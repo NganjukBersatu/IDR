@@ -5,12 +5,8 @@ import { bizDemo } from '../data/home'
 
 const active = ref(0)
 const cur = computed(() => bizDemo[active.value])
-let timer = null
-
 const bizEl = ref(null)
-const dragging = ref(false)
-const hasLeft = ref(false)
-let down = false, moved = false, startX = 0, startLeft = 0
+let timer = null
 
 let autoplay = true
 
@@ -32,41 +28,20 @@ function pick(i) {
   active.value = i
 }
 
-function onDown(e) {
-  down = true
-  moved = false
-  startX = e.pageX
-  startLeft = bizEl.value.scrollLeft
-}
-function onMove(e) {
-  if (!down) return
-  const dx = e.pageX - startX
-  if (Math.abs(dx) > 4) {
-    moved = true
-    dragging.value = true
-  }
-  bizEl.value.scrollLeft = startLeft - dx
-}
-function onUp() {
-  down = false
-  dragging.value = false
-}
-function onScroll() {
-  hasLeft.value = bizEl.value.scrollLeft > 4
-}
-function onClickCapture(e) {
-  if (moved) {
-    e.stopPropagation()
-    e.preventDefault()
-    moved = false
-  }
-}
-
+// geser baris tab seperlunya agar tab aktif terlihat penuh
 watch(active, async () => {
   await nextTick()
   const el = bizEl.value
   const b = el?.querySelector('.on')
-  if (b) el.scrollTo({ left: b.offsetLeft - (el.clientWidth - b.offsetWidth) / 2, behavior: 'smooth' })
+  if (!el || !b) return
+  const pad = 12
+  const left = b.offsetLeft - pad
+  const right = b.offsetLeft + b.offsetWidth + pad
+  if (left < el.scrollLeft) {
+    el.scrollTo({ left: Math.max(left, 0), behavior: 'smooth' })
+  } else if (right > el.scrollLeft + el.clientWidth) {
+    el.scrollTo({ left: right - el.clientWidth, behavior: 'smooth' })
+  }
 })
 
 onMounted(() => {
@@ -100,7 +75,9 @@ onBeforeUnmount(stop)
       <div class="top"><span>IDR Kasir</span><span>#0231</span></div>
       <div class="cap">{{ cur.caption }}</div>
       <div>
-        <div v-for="r in cur.rows" :key="r[0]" class="row"><span>{{ r[0] }}</span><span>{{ r[1] }}</span></div>
+        <div v-for="r in cur.rows" :key="r[0]" class="row">
+          <span>{{ r[0] }}</span><span>{{ r[1] }}</span>
+        </div>
       </div>
       <div class="tot"><span>Total</span><span>{{ cur.total }}</span></div>
       <div class="pay"><Icon name="qr" />Bayar · QRIS / Tunai / Kartu</div>
