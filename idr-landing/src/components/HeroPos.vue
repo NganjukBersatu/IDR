@@ -12,8 +12,23 @@ const dragging = ref(false)
 const hasLeft = ref(false)
 let down = false, moved = false, startX = 0, startLeft = 0
 
-function pick(i) {
+let autoplay = true
+
+function stop() {
   clearInterval(timer)
+  timer = null
+}
+function start() {
+  if (!autoplay) return
+  stop()
+  timer = setInterval(() => {
+    active.value = (active.value + 1) % bizDemo.length
+  }, 6000)
+}
+
+function pick(i) {
+  autoplay = false
+  stop()
   active.value = i
 }
 
@@ -55,16 +70,17 @@ watch(active, async () => {
 })
 
 onMounted(() => {
-  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return
-  timer = setInterval(() => {
-    active.value = (active.value + 1) % bizDemo.length
-  }, 6000)
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    autoplay = false
+    return
+  }
+  start()
 })
-onBeforeUnmount(() => clearInterval(timer))
+onBeforeUnmount(stop)
 </script>
 
 <template>
-  <div class="hr">
+  <div class="hr" @mouseenter="stop" @mouseleave="start" @focusin="stop" @focusout="start">
     <div
       class="biz"
       :class="{ drag: dragging, 'has-left': hasLeft }"
@@ -76,7 +92,7 @@ onBeforeUnmount(() => clearInterval(timer))
       @scroll="onScroll"
       @click.capture="onClickCapture"
     >
-      <button v-for="(b, i) in bizDemo" :key="b.name" type="button" :class="{ on: active === i }" @click="pick(i)">
+      <button v-for="(b, i) in bizDemo" :key="b.name" type="button" :class="{ on: active === i }" :aria-pressed="active === i" @click="pick(i)">
         {{ b.name }}
       </button>
     </div>
@@ -87,7 +103,7 @@ onBeforeUnmount(() => clearInterval(timer))
         <div v-for="r in cur.rows" :key="r[0]" class="row"><span>{{ r[0] }}</span><span>{{ r[1] }}</span></div>
       </div>
       <div class="tot"><span>Total</span><span>{{ cur.total }}</span></div>
-      <div class="pay"><Icon name="qr" />BAYAR · QRIS / Tunai / Kartu</div>
+      <div class="pay"><Icon name="qr" />Bayar · QRIS / Tunai / Kartu</div>
     </div>
   </div>
 </template>

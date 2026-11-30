@@ -1,12 +1,14 @@
+export const WA_NUMBER = '6285119966640'
+
 export const features = [
-  { icon: 'receipt', title: 'Kasir & Struk', desc: 'Cetak struk thermal, kirim lewat WhatsApp, atau struk digital.' },
-  { icon: 'box', title: 'Manajemen Stok', desc: 'Multi-gudang, stok opname, dan notifikasi stok menipis.' },
-  { icon: 'card', title: 'Multi Pembayaran', desc: 'Tunai, QRIS, kartu, e-wallet, dan transfer bank.' },
-  { icon: 'chart', title: 'Laporan Penjualan', desc: 'Harian, bulanan, per produk, per kasir, hingga laba rugi.' },
-  { icon: 'users', title: 'Pelanggan & Poin', desc: 'Data pelanggan, program member, dan diskon loyalitas.' },
-  { icon: 'store', title: 'Multi Cabang', desc: 'Pantau semua outlet dari satu dashboard pusat.' },
-  { icon: 'shield', title: 'Hak Akses Karyawan', desc: 'Atur peran pemilik, admin, dan kasir dengan aman.' },
-  { icon: 'wifioff', title: 'Mode Offline', desc: 'Tetap jualan saat internet mati, data tersinkron otomatis.' },
+  { icon: 'receipt', title: 'Kasir dan struk', desc: 'Cetak struk thermal, kirim lewat WhatsApp, atau struk digital.' },
+  { icon: 'box', title: 'Manajemen stok', desc: 'Multi-gudang, stok opname, dan notifikasi stok menipis.' },
+  { icon: 'card', title: 'Multi pembayaran', desc: 'Tunai, QRIS, kartu, e-wallet, dan transfer bank.' },
+  { icon: 'chart', title: 'Laporan penjualan', desc: 'Harian, bulanan, per produk, per kasir, hingga laba rugi.' },
+  { icon: 'users', title: 'Pelanggan dan poin', desc: 'Data pelanggan, program member, dan diskon loyalitas.' },
+  { icon: 'store', title: 'Multi cabang', desc: 'Pantau semua outlet dari satu dashboard pusat.' },
+  { icon: 'shield', title: 'Hak akses karyawan', desc: 'Atur peran pemilik, admin, dan kasir dengan aman.' },
+  { icon: 'wifioff', title: 'Mode offline', desc: 'Tetap jualan saat internet mati, data tersinkron otomatis.' },
   { icon: 'link', title: 'Integrasi', desc: 'Terhubung dengan marketplace, akuntansi, dan printer.' },
 ]
 
@@ -24,10 +26,10 @@ export const testimonials = [
 
 export const chips = [
   { id: 'semua', label: 'Semua' },
-  { id: 'toko', label: 'Toko & Minimarket' },
-  { id: 'kafe', label: 'Kafe & Kuliner' },
+  { id: 'toko', label: 'Toko dan minimarket' },
+  { id: 'kafe', label: 'Kafe dan kuliner' },
   { id: 'fashion', label: 'Fashion' },
-  { id: 'multi', label: 'Multi Cabang' },
+  { id: 'multi', label: 'Multi cabang' },
 ]
 
 export const businessTypes = [
@@ -40,7 +42,7 @@ export const businessTypes = [
 export const contactInfo = [
   { icon: 'mail', label: 'Email', value: 'idrofficialcorp@gmail.com' },
   { icon: 'phone', label: 'WhatsApp', value: '+62 851-1996-6640' },
-  { icon: 'pin', label: 'Alamat', value: 'Dsn. Batur, Ds. Sumberkepuh, Kec. Tanjunganom, Kab. Ngajuk, Prov. Jawa Timur, Indonesia' },
+  { icon: 'pin', label: 'Alamat', value: 'Dsn. Batur, Ds. Sumberkepuh, Kec. Tanjunganom, Kab. Nganjuk, Prov. Jawa Timur, Indonesia' },
   { icon: 'clock', label: 'Jam layanan', value: 'Senin–Sabtu, 08.00–20.00 WIB' },
 ]
 

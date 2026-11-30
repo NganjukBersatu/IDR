@@ -16,5 +16,19 @@ const router = createRouter({
   scrollBehavior: () => ({ top: 0 }),
 })
 
+const BASE_TITLE = 'IDR - Integrated Digital Retail'
+const titles = {
+  '/fitur': 'Fitur',
+  '/harga': 'Harga',
+  '/faq': 'Pertanyaan umum',
+  '/kontak': 'Kontak',
+  '/testimoni': 'Testimoni',
+  '/tentang': 'Tentang',
+}
+router.afterEach((to) => {
+  const t = titles[to.path]
+  document.title = t ? `${t} | IDR` : to.path === '/' ? BASE_TITLE : 'Halaman tidak ditemukan | IDR'
+})
+
 createApp(App).use(router).mount('#app')
 setupReveal(router)

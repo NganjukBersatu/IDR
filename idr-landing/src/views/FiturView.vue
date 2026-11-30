@@ -7,7 +7,7 @@ import { features } from '../data/pages.js'
 <template>
   <div class="page show">
     <div class="wrap pgh">
-      <h1>Fitur lengkap, <br>tanpa ribet.</h1>
+      <h1>Fitur lengkap, <br>tanpa ribet</h1>
       <p class="lead">Semua yang dibutuhkan untuk menjalankan retail modern dalam satu aplikasi.</p>
     </div>
 

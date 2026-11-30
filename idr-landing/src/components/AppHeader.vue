@@ -33,14 +33,14 @@ const links = [
   <header>
     <div class="wrap">
       <nav>
-        <RouterLink to="/" aria-label="IDR"><img class="logo" :src="logo" alt="IDR" /></RouterLink>
-        <ul class="menu" :class="{ open }">
+        <RouterLink to="/" aria-label="IDR"><img class="logo" :src="logo" alt="IDR" width="105" height="32" fetchpriority="high" /></RouterLink>
+        <ul id="menu-utama" class="menu" :class="{ open }">
           <li v-for="l in links" :key="l.to">
             <RouterLink :to="l.to" @click="open = false">{{ l.label }}</RouterLink>
           </li>
         </ul>
-        <RouterLink class="btn" to="/kontak">Konsultasi Gratis <Icon name="arrow" /></RouterLink>
-        <button class="burger" aria-label="Menu" @click="open = !open"><Icon name="i-menu" /></button>
+        <RouterLink class="btn" to="/kontak">Konsultasi gratis <Icon name="arrow" /></RouterLink>
+        <button class="burger" aria-label="Menu" aria-controls="menu-utama" :aria-expanded="open" @click="open = !open"><Icon name="i-menu" /></button>
       </nav>
     </div>
   </header>

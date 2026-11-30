@@ -35,7 +35,7 @@ const eco = [
   },
   {
     icon: "receipt",
-    title: "Perangkat & printer",
+    title: "Perangkat dan printer",
     desc: "Kompatibel dengan tablet, printer thermal, laci kas, dan barcode scanner.",
   },
   {
@@ -121,7 +121,7 @@ const apa = [
   <section class="hs">
     <div class="wrap hero">
       <div>
-        <h1>Kasir pintar untuk usaha yang makin bertumbuh.</h1>
+        <h1>Kasir pintar untuk usaha yang makin bertumbuh</h1>
         <p class="lead">
           IDR (Integrated Digital Retail) menyatukan kasir, stok, laporan, dan
           pelanggan dalam satu aplikasi. Transaksi lebih cepat, catatan lebih
@@ -160,7 +160,7 @@ const apa = [
   <!-- FITUR UNGGULAN -->
   <section>
     <div class="wrap center">
-      <h2>Fitur untuk hemat waktu dan biaya operasional.</h2>
+      <h2>Fitur untuk hemat waktu dan biaya operasional</h2>
       <p class="lead">
         Dari pencatatan transaksi sampai laporan akhir bulan, semuanya terkelola
         dalam satu platform.
@@ -242,7 +242,7 @@ const apa = [
   <!-- JENIS USAHA -->
   <section class="alt">
     <div class="wrap center">
-      <h2>Pilihan tepat untuk berbagai jenis usaha.</h2>
+      <h2>Pilihan tepat untuk berbagai jenis usaha</h2>
       <p class="lead">
         Pilih jenis usahamu dan lihat fitur yang paling membantu.
       </p>
@@ -253,7 +253,7 @@ const apa = [
   <!-- EKOSISTEM -->
   <section>
     <div class="wrap center">
-      <h2>Ekosistem lengkap untuk menumbuhkan usaha.</h2>
+      <h2>Ekosistem lengkap untuk menumbuhkan usaha</h2>
       <p class="lead">
         Selain kasir, IDR melengkapi kebutuhan operasional harianmu.
       </p>
@@ -270,7 +270,7 @@ const apa = [
   <!-- PERBANDINGAN -->
   <section class="alt">
     <div class="wrap center">
-      <h2>Kenapa memilih IDR?</h2>
+      <h2>Alasan memilih IDR</h2>
       <p class="lead">
         Fitur, layanan, dan pendampingan lengkap supaya usahamu cepat naik
         kelas.
@@ -303,11 +303,11 @@ const apa = [
   <section>
     <div class="wrap two">
       <div class="logo-box">
-        <img :src="logo" alt="IDR" />
+        <img :src="logo" alt="IDR" width="640" height="195" loading="lazy" />
         <p>Integrated Digital Retail</p>
       </div>
       <div>
-        <h2>Kami bantu retail Indonesia naik kelas.</h2>
+        <h2>Kami bantu retail Indonesia naik kelas</h2>
         <p>
           IDR adalah aplikasi kasir all-in-one yang lahir dari satu masalah
           sederhana: pemilik usaha terlalu sibuk mencatat, sampai lupa
@@ -333,7 +333,7 @@ const apa = [
   <!-- FITUR LAINNYA -->
   <section class="alt">
     <div class="wrap center">
-      <h2>Dan masih banyak lagi dalam satu aplikasi.</h2>
+      <h2>Dan masih banyak lagi dalam satu aplikasi</h2>
       <p class="lead">Dari transaksi pertama hingga laporan akhir bulan.</p>
       <div class="grid" style="text-align: left">
         <div v-for="f in features.slice(0, 6)" :key="f.title" class="card">
@@ -365,7 +365,7 @@ const apa = [
   <!-- TESTIMONI -->
   <section class="alt">
     <div class="wrap center">
-      <h2>Dipercaya pemilik usaha di seluruh Indonesia.</h2>
+      <h2>Dipercaya pemilik usaha di seluruh Indonesia</h2>
       <p class="lead">
         Cerita nyata dari toko, kafe, dan retail yang sudah beralih ke IDR.
       </p>
@@ -397,7 +397,7 @@ const apa = [
   <!-- HARGA -->
   <section>
     <div class="wrap center">
-      <h2>Harga jelas, tanpa biaya tersembunyi.</h2>
+      <h2>Harga jelas, tanpa biaya tersembunyi</h2>
       <p class="lead">
         Pilih paket yang sesuai, atau <b>konsultasi gratis</b> dulu dengan tim kami.
       </p>
@@ -410,7 +410,7 @@ const apa = [
     <div class="wrap">
       <div class="two" style="align-items: start">
         <div>
-          <h2>Apa itu aplikasi kasir (POS)?</h2>
+          <h2>Mengenal aplikasi kasir (POS)</h2>
           <p>
             Aplikasi POS (Point of Sale) adalah sistem untuk memproses transaksi
             penjualan, mencatat stok, dan menyusun laporan secara otomatis.
@@ -456,7 +456,7 @@ const apa = [
   <section>
     <div class="wrap">
       <div class="ctab">
-        <h2>Mulai konsultasi sekarang, gratis!</h2>
+        <h2>Mulai konsultasi sekarang, gratis</h2>
         <p class="lead">
           Dari kasir, stok, sampai laporan, kami bantu atur semuanya agar usahamu lebih rapi dan siap bertumbuh. 
         </p>

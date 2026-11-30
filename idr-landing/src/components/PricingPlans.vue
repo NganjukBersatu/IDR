@@ -7,7 +7,7 @@ import { plans } from '../data/home'
   <div class="plans-box">
     <div class="plans">
       <div v-for="p in plans" :key="p.name" class="plan" :class="{ pop: p.pop }">
-        <div v-if="p.pop" class="tag"><Icon name="star" f />PALING POPULER</div>
+        <div v-if="p.pop" class="tag"><Icon name="star" f />Paling populer</div>
         <h3>{{ p.name }}</h3>
         <div class="d">{{ p.desc }}</div>
         <div class="price" :class="{ ask: p.ask }">{{ p.price }}<small v-if="p.unit"> {{ p.unit }}</small></div>

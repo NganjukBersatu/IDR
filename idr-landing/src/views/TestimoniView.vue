@@ -15,7 +15,7 @@ const list = computed(() =>
 <template>
   <div class="page show">
     <div class="wrap pgh center">
-      <h1>Cerita sukses dari <br>pelanggan IDR.</h1>
+      <h1>Cerita sukses dari <br>pelanggan IDR</h1>
       <p class="lead">Dari warung hingga jaringan butik, ribuan pemilik usaha sudah merasakan kemudahan mengelola toko bersama IDR.</p>
     </div>
 
@@ -42,8 +42,10 @@ const list = computed(() =>
           <button
             v-for="c in chips"
             :key="c.id"
+            type="button"
             class="chip"
             :class="{ on: active === c.id }"
+            :aria-pressed="active === c.id"
             @click="active = c.id"
           >{{ c.label }}</button>
         </div>
@@ -57,9 +59,9 @@ const list = computed(() =>
     <section>
       <div class="wrap">
         <div class="ctab">
-          <h2>Giliran usaha Anda bercerita.</h2>
+          <h2>Giliran usaha Anda bercerita</h2>
           <p class="lead">Bergabung bersama ribuan pemilik usaha yang sudah naik kelas bersama IDR.</p>
-          <RouterLink class="btn y" to="/kontak">Konsultasi Gratis Sekarang <Icon name="arrow" /></RouterLink>
+          <RouterLink class="btn y" to="/kontak">Konsultasi gratis sekarang <Icon name="arrow" /></RouterLink>
         </div>
       </div>
     </section>
