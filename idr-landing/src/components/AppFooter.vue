@@ -1,7 +1,7 @@
 <script setup>
 import Icon from './Icon.vue'
 import footerLogo from '../assets/footer-logo.png'
-import { socials } from '../data/pages.js'
+import { socials, WA_NUMBER } from '../data/pages.js'
 </script>
 
 <template>
@@ -9,7 +9,7 @@ import { socials } from '../data/pages.js'
     <div class="wrap">
       <div class="fg">
         <div>
-          <img class="logo" :src="footerLogo" alt="IDR">
+          <img class="logo" :src="footerLogo" alt="IDR" width="98" height="30" loading="lazy">
           <p style="display:block">Integrated Digital Retail. Aplikasi kasir modern untuk usaha yang ingin bertumbuh.</p>
           <div class="soc">
             <a v-for="s in socials" :key="s.label" :href="s.href" target="_blank" rel="noopener" :aria-label="s.label">
@@ -33,7 +33,7 @@ import { socials } from '../data/pages.js'
           <RouterLink to="/fitur">Kasir</RouterLink>
           <RouterLink to="/fitur">Stok</RouterLink>
           <RouterLink to="/fitur">Laporan</RouterLink>
-          <RouterLink to="/harga">Paket Harga</RouterLink>
+          <RouterLink to="/harga">Paket harga</RouterLink>
         </div>
 
         <div>
@@ -52,7 +52,7 @@ import { socials } from '../data/pages.js'
           </p>
           <p>
             <Icon name="phone" />
-            <a href="https://wa.me/628511996640" target="_blank" rel="noopener">+62 851-1996-6640</a>
+            <a :href="`https://wa.me/${WA_NUMBER}`" target="_blank" rel="noopener">+62 851-1996-6640</a>
           </p>
           <p class="alamat">
             <Icon name="pin" />

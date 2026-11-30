@@ -12,13 +12,13 @@ import logo from '../assets/logo.png'
           <p class="lead"><b>IDR</b> adalah singkatan dari <b>Integrated Digital Retail</b>: satu ekosistem digital yang menyatukan seluruh proses retail, dari kasir sampai laporan.</p>
           <p>Kami percaya setiap pelaku usaha, kecil maupun besar, berhak punya alat yang canggih namun mudah dipakai.</p>
         </div>
-        <div class="logo-box"><img :src="logo" alt="Logo IDR"></div>
+        <div class="logo-box"><img :src="logo" alt="Logo IDR" width="640" height="195"></div>
       </div>
     </section>
 
     <section class="alt">
       <div class="wrap">
-        <h2>Visi &amp; Misi</h2>
+        <h2>Visi dan misi</h2>
         <div class="steps" style="grid-template-columns:1fr 1fr">
           <div class="step">
             <div class="n"><Icon name="target" /></div>

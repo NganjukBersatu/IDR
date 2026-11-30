@@ -10,7 +10,7 @@ const topThree = testimonials.slice(0, 3)
 <template>
   <div class="page show">
     <div class="wrap pgh center">
-      <h1>Harga jelas, <br>tanpa biaya tersembunyi.</h1>
+      <h1>Harga jelas, <br>tanpa biaya tersembunyi</h1>
       <p class="lead">Pilih paket sesuai kebutuhan usaha Anda. Konsultasi gratis sebelum berlangganan.</p>
     </div>
 
