@@ -66,7 +66,7 @@ const cmp = [
   ],
   [
     "Harga jelas",
-    "Paket sesuai skala usaha, mulai dari gratis",
+    "Paket sesuai kebutuhan usaha, harga jelas",
     "Transparan",
     "Biaya tak terduga",
   ],
@@ -397,10 +397,9 @@ const apa = [
   <!-- HARGA -->
   <section>
     <div class="wrap center">
-      <h2>Harga jelas, mulai dari gratis.</h2>
+      <h2>Harga jelas, tanpa biaya tersembunyi.</h2>
       <p class="lead">
-        Semua paket berbayar bisa dicoba <b>gratis 14 hari</b>. Tanpa kartu
-        kredit.
+        Pilih paket yang sesuai, atau <b>konsultasi gratis</b> dulu dengan tim kami.
       </p>
       <PricingPlans />
     </div>
@@ -472,7 +471,7 @@ const apa = [
             ><Icon name="support" />Tim kami siap membantu setiap hari
             kerja</span
           >
-          <span><Icon name="phone" />+62 812-0000-0000</span>
+          <span><Icon name="phone" />+62 851-1996-6640</span>
         </div>
       </div>
     </div>

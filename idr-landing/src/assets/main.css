@@ -102,6 +102,7 @@ h2{font-size:clamp(26px,3.4vw,38px);line-height:1.2;margin-bottom:12px}
 .plan .tag{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--y);color:var(--k);font-weight:800;font-size:12px;padding:5px 14px;border-radius:99px;white-space:nowrap;display:flex;gap:6px;align-items:center}
 .plan h3{font-size:22px}.plan .d{color:var(--mut);font-size:14px;min-height:42px}.plan.pop .d{color:#bbb}
 .price{font-size:42px;font-weight:800;margin-top:10px;line-height:1.1;letter-spacing:-.03em}.price small{font-size:15px;font-weight:600;opacity:.65;letter-spacing:0}
+.price.ask{font-size:30px;padding:6px 0}
 .was{font-size:13px;min-height:20px;opacity:.7}
 .plan ul{list-style:none;padding:0;margin:20px 0 28px;flex:1;display:grid;gap:10px;font-size:15px}
 .plan li{display:flex;gap:10px;align-items:flex-start}
@@ -160,6 +161,8 @@ footer .logo{height:30px;margin-bottom:14px}
 footer h4{color:#fff;margin-bottom:12px;font-size:15px}
 footer a{display:block;padding:4px 0;color:#bdbdb0;transition:.2s}footer a:hover{color:var(--y)}
 footer p{display:flex;gap:8px;align-items:center;margin-bottom:6px}
+footer p.alamat{align-items:flex-start}
+footer p.alamat .i{margin-top:5px}
 footer .soc{margin-top:16px;color:#ddd}
 .copy{border-top:1px solid #2e2e2e;margin-top:40px;padding-top:20px;font-size:13.5px;text-align:center;color:#8a8a80}
 @media(max-width:900px){

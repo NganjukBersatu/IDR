@@ -11,7 +11,7 @@ const topThree = testimonials.slice(0, 3)
   <div class="page show">
     <div class="wrap pgh center">
       <h1>Harga jelas, <br>tanpa biaya tersembunyi.</h1>
-      <p class="lead">Pilih paket sesuai ukuran usaha. Coba gratis 14 hari, upgrade atau turun paket kapan saja.</p>
+      <p class="lead">Pilih paket sesuai kebutuhan usaha Anda. Konsultasi gratis sebelum berlangganan.</p>
     </div>
 
     <section style="padding-top:0">

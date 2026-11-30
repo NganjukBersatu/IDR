@@ -38,9 +38,9 @@ export const businessTypes = [
 ]
 
 export const contactInfo = [
-  { icon: 'mail', label: 'Email', value: 'halo@idr.co.id' },
-  { icon: 'phone', label: 'WhatsApp', value: '+62 812-0000-0000' },
-  { icon: 'pin', label: 'Alamat', value: 'Jl. Contoh No. 1, Indonesia' },
+  { icon: 'mail', label: 'Email', value: 'idrofficialcorp@gmail.com' },
+  { icon: 'phone', label: 'WhatsApp', value: '+62 851-1996-6640' },
+  { icon: 'pin', label: 'Alamat', value: 'Dsn. Batur, Ds. Sumberkepuh, Kec. Tanjunganom, Kab. Ngajuk, Prov. Jawa Timur, Indonesia' },
   { icon: 'clock', label: 'Jam layanan', value: 'Senin–Sabtu, 08.00–20.00 WIB' },
 ]
 
