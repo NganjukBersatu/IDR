@@ -30,12 +30,12 @@ export const faqs = [
 ]
 
 export const plans = [
-  { name: 'Starter', desc: 'Untuk usaha yang baru mulai.', monthly: 0, yearly: 0, cta: 'Mulai Gratis',
-    features: ['1 kasir & 1 outlet', 'Hingga 100 produk', 'Laporan penjualan dasar', 'Struk digital', 'Dukungan via email'] },
-  { name: 'Bisnis', desc: 'Untuk toko yang sedang berkembang.', monthly: 149000, yearly: 119000, cta: 'Konsultasi Gratis', pop: true,
-    features: ['5 kasir & 1 outlet', 'Produk tak terbatas', 'Laporan lengkap & laba rugi', 'Member, poin & diskon', 'Mode offline', 'Dukungan WhatsApp'] },
-  { name: 'Enterprise', desc: 'Untuk jaringan multi cabang.', monthly: 399000, yearly: 319000, cta: 'Konsultasi Gratis',
-    features: ['Kasir & outlet tak terbatas', 'Dashboard pusat multi cabang', 'Integrasi & API', 'Hak akses lanjutan', 'Manajer akun khusus', 'Dukungan prioritas 24/7'] },
+  { name: 'Standart', desc: 'Paket dasar untuk memulai usaha Anda.', price: 'Rp 2,4', unit: 'juta /tahun', note: 'Ditagih per tahun', cta: 'Konsultasi Gratis',
+    features: ['Semua fitur utama IDR', 'Kasir & laporan penjualan', 'Manajemen produk & stok', 'Struk digital', 'Dukungan via WhatsApp'] },
+  { name: 'Custom Tampilan', desc: 'Tampilan disesuaikan dengan brand Anda.', price: 'Rp 3,5', unit: 'juta /tahun', note: 'Ditagih per tahun', cta: 'Konsultasi Gratis', pop: true,
+    features: ['Semua fitur paket Standart', 'Logo & warna sesuai brand', 'Tampilan kasir & struk custom', 'Dukungan via WhatsApp'] },
+  { name: 'Custom Fitur', desc: 'Fitur dibuat sesuai kebutuhan usaha Anda.', price: 'Tanyakan Admin', ask: true, note: 'Harga menyesuaikan kebutuhan', cta: 'Tanyakan ke Admin',
+    features: ['Semua fitur paket Custom Tampilan', 'Fitur khusus sesuai kebutuhan', 'Konsultasi kebutuhan bersama tim', 'Dukungan prioritas'] },
 ]
 
 export const bizDemo = [

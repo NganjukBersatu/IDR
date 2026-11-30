@@ -46,9 +46,22 @@ import { socials } from '../data/pages.js'
 
         <div>
           <h4>Kontak</h4>
-          <p><Icon name="mail" />idrofficialcorp@gmail.com</p>
-          <p><Icon name="phone" />+62 812-0000-0000</p>
-          <p><Icon name="pin" />Indonesia</p>
+          <p>
+            <Icon name="mail" />
+            <a href="mailto:idrofficialcorp@gmail.com">idrofficialcorp@gmail.com</a>
+          </p>
+          <p>
+            <Icon name="phone" />
+            <a href="https://wa.me/628511996640" target="_blank" rel="noopener">+62 851-1996-6640</a>
+          </p>
+          <p class="alamat">
+            <Icon name="pin" />
+            <a
+              href="https://www.google.com/maps/place/Sanggar+Seni+Gratis/@-7.6630738,111.9929512,17z/data=!3m1!4b1!4m6!3m5!1s0x2e784f93d2028ed7:0x669b4760263b49e2!8m2!3d-7.6630791!4d111.9955261!16s%2Fg%2F11qgb5dfmk?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D"
+              target="_blank"
+              rel="noopener"
+            >Dsn. Batur, Ds. Sumberkepuh, Kec. Tanjunganom, Kab. Nganjuk, Prov. Jawa Timur, Indonesia</a>
+          </p>
         </div>
       </div>
 
