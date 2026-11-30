@@ -35,12 +35,12 @@ onUnmounted(() => {
 
 <template>
   <div class="page show">
-    <div class="wrap pgh">
+    <div class="wrap pgh kontak-head">
       <h1>Konsultasi gratis, <br>hubungi kami.</h1>
       <p class="lead">Isi formulir untuk menjadwalkan konsultasi atau minta demo. Tim kami akan menghubungi Anda.</p>
     </div>
 
-    <section style="padding-top:10px">
+    <section class="kontak-body">
       <div class="wrap two" style="align-items:start">
         <form @submit.prevent="submit">
           <label>Nama<input required placeholder="Nama lengkap"></label>
@@ -95,3 +95,27 @@ onUnmounted(() => {
     </section>
   </div>
 </template>
+
+<style scoped>
+/* rapatkan jarak judul ke formulir */
+.kontak-head {
+  padding-bottom: 36px;
+}
+.kontak-head .lead {
+  margin-bottom: 0;
+}
+/* !important diperlukan karena main.css punya .pgh+section{padding-top:64px!important} */
+.kontak-body {
+  padding-top: 0 !important;
+  padding-bottom: 72px;
+}
+
+@media (max-width: 900px) {
+  .kontak-head {
+    padding-bottom: 24px;
+  }
+  .kontak-body {
+    padding-bottom: 56px;
+  }
+}
+</style>

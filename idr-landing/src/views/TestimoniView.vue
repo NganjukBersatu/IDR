@@ -14,12 +14,12 @@ const list = computed(() =>
 
 <template>
   <div class="page show">
-    <div class="wrap pgh center">
+    <div class="wrap pgh center testi-head">
       <h1>Cerita sukses dari <br>pelanggan IDR.</h1>
       <p class="lead">Dari warung hingga jaringan butik, ribuan pemilik usaha sudah merasakan kemudahan mengelola toko bersama IDR.</p>
     </div>
 
-    <section style="padding-top:20px">
+    <section class="testi-list">
       <div class="wrap">
         <div class="rate">
           <div>
@@ -65,3 +65,26 @@ const list = computed(() =>
     </section>
   </div>
 </template>
+
+<style scoped>
+/* kartu rating naik sedikit saja (sekitar 40px dari aslinya) */
+.testi-head {
+  padding-bottom: 64px;
+}
+.testi-head .lead {
+  margin-bottom: 0;
+}
+/* !important diperlukan karena main.css punya .pgh+section{padding-top:64px!important} */
+.testi-list {
+  padding-top: 56px !important;
+}
+
+@media (max-width: 900px) {
+  .testi-head {
+    padding-bottom: 40px;
+  }
+  .testi-list {
+    padding-top: 40px !important;
+  }
+}
+</style>
