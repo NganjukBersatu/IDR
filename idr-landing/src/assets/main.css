@@ -289,3 +289,46 @@ h1,h2,h3{overflow-wrap:break-word}
 .biz::-webkit-scrollbar{display:none}
 .biz button{flex:none;white-space:nowrap}
 .biz.drag{cursor:grabbing;user-select:none}
+/* ===== Tab hero: satu baris, ukuran menyesuaikan lebar kolom ===== */
+.hr {
+  container-type: inline-size;
+}
+
+.biz,
+.biz.has-left {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 6px;
+  overflow: visible;
+  padding: 0;
+  margin: 0 0 16px;
+  cursor: default;
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+.biz::before,
+.biz::after {
+  display: none;
+}
+
+.biz button {
+  flex: 1 1 auto;
+  min-width: 0;
+  white-space: nowrap;
+  text-align: center;
+  padding: 8px 0.7em;
+  font-size: clamp(11px, 2.7cqw, 14px);
+}
+
+/* kolom sangat sempit (HP kecil): empat tab rapi 2 x 2, tidak ada yang terpotong */
+@container (max-width: 380px) {
+  .biz,
+  .biz.has-left {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .biz button {
+    font-size: 13.5px;
+    padding: 9px 10px;
+  }
+}

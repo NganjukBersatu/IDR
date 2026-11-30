@@ -6,12 +6,12 @@ import { features } from '../data/pages.js'
 
 <template>
   <div class="page show">
-    <div class="wrap pgh">
+    <div class="wrap pgh fitur-head">
       <h1>Fitur lengkap, <br>tanpa ribet.</h1>
       <p class="lead">Semua yang dibutuhkan untuk menjalankan retail modern dalam satu aplikasi.</p>
     </div>
 
-    <section style="padding-top:10px">
+    <section class="fitur-list">
       <div class="wrap">
         <div class="grid" style="margin-top:0">
           <div v-for="f in features" :key="f.title" class="card">
@@ -28,3 +28,27 @@ import { features } from '../data/pages.js'
     </section>
   </div>
 </template>
+
+<style scoped>
+/* rapatkan jarak judul ke kartu */
+.fitur-head {
+  padding-bottom: 28px;
+}
+.fitur-head .lead {
+  margin-bottom: 0;
+}
+/* !important diperlukan karena main.css punya .pgh+section{padding-top:64px!important} */
+.fitur-list {
+  padding-top: 0 !important;
+  padding-bottom: 72px;
+}
+
+@media (max-width: 900px) {
+  .fitur-head {
+    padding-bottom: 20px;
+  }
+  .fitur-list {
+    padding-bottom: 56px;
+  }
+}
+</style>
