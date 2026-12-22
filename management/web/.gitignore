@@ -1,0 +1,6 @@
+# Hasil render web admin POS (copier) yang dipakai sebagai $lib; dibuat ulang setiap build, tidak pernah disunting di sini.
+/pos-web
+# Taut ke pos-web/node_modules: satu salinan svelte dan kit untuk komponen POS dan halaman Management.
+/node_modules
+/.svelte-kit
+/build

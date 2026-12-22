@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_place">IDR</string>
+    <string name="about_purpose">Aplikasi ini dikembangkan khusus untuk IDR oleh Nganjuk Young Preneur sebagai sarana pendukung kegiatan operasional harian. Di perangkat operasional, aplikasi ini melayani kasir, papan penyiapan, sesi kas, dan pengeluaran; di perangkat karyawan, aplikasi ini mencatat absensi, jadwal kerja, lembur, dan penugasan. Semuanya disusun berdasarkan kebutuhan kerja yang sebenarnya di lapangan, agar setiap pekerjaan tercatat rapi, mudah dipantau, dan dapat dipertanggungjawabkan.</string>
+    <string name="about_thanks">Terima kasih kepada seluruh karyawan IDR yang telah menggunakan aplikasi ini dan memberikan masukan selama proses pengembangan. Setiap masukan menjadi bahan pertimbangan untuk penyempurnaan berikutnya, sehingga aplikasi ini dapat terus disesuaikan dengan kebutuhan kerja IDR di masa mendatang.</string>
+    <string name="shell_logo_description">Logo IDR</string>
+    <string name="login_title">Masuk ke IDR</string>
+    <string name="login_brand_image">IDR Integrated Digital Retail</string>
+    <string name="shell_rail_subtitle">IDR</string>
+    <string name="splash_app_name">IDR</string>
+    <string name="about_developer_line">Pengembang: Nganjuk Young Preneur</string>
+</resources>

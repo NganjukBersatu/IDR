@@ -1,0 +1,33 @@
+# Secrets and local settings: never commit these.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and scratch
+*.log
+*.tmp
+
+# Paket Node di akar repo, misalnya SDK railway untuk railway config plan.
+node_modules/
+
+# Rancangan internal memuat nama klien lain, jadi tidak ikut ke repo tim.
+/docs/

@@ -1,0 +1,12 @@
+"""Every sentence the admin reads about procedures, in one place."""
+
+DRAFT_NOT_FOUND = "Draf tidak ditemukan."
+OTHER_BRANCH = "SOP ini milik cabang lain."
+GLOBAL_LOCKED = "SOP untuk semua cabang hanya bisa diatur akun yang tidak terikat satu cabang."
+ORDER_LOCKED = "Urutan SOP hanya bisa diatur akun yang tidak terikat satu cabang."
+ORDER_MISMATCH = "Urutan tidak cocok dengan daftar SOP. Muat ulang halaman lalu coba lagi."
+MEDIA_UNREADABLE = "Pilih foto atau video."
+MEDIA_NOT_SAVED = "Berkas gagal disimpan. Coba lagi."
+IMAGE_LINK_UNREADABLE = "Gambar dari tautan di slide {slide} tidak dapat diambil. Periksa tautannya, atau unggah gambarnya langsung."
+ONE_IMAGE_LINK_UNREADABLE = "Gambar dari tautan itu tidak dapat diambil. Periksa tautannya, atau unggah gambarnya langsung."
+TOO_MANY_IMAGE_LINKS = "Paling banyak {limit} gambar dari tautan dalam sekali simpan. Unggah sebagian gambarnya langsung, lalu simpan lagi."

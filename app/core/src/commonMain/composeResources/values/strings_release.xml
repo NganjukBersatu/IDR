@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Milik klien: copier update tidak menimpa berkas ini, jadi ganti ringkasannya sendiri setiap rilis. -->
+<resources>
+    <!-- Ringkasan PWA karyawan di iPhone dan iPad, dibaca PWA lewat generate-strings.mjs. -->
+    <string name="release_employee_attendance">Absen masuk dan pulang dengan foto dan lokasi langsung dari ponsel</string>
+    <string name="release_employee_schedule">Jadwal kerja pribadi dapat dilihat kapan saja</string>
+    <string name="release_employee_tasks">Tugas harian dan tugas rutin dikerjakan dan dikirim lengkap dengan foto</string>
+    <string name="release_employee_guides">Panduan kerja dapat dibaca langsung dari ponsel</string>
+    <!-- Ringkasan APK versi ini, dibaca app dan halaman Unduhan. -->
+    <string name="release_apk_cashier">Kasir untuk mencatat pesanan dan menerima pembayaran tunai maupun nontunai</string>
+    <string name="release_apk_open_bills">Pesanan dapat disimpan sebagai tagihan terbuka dan dibayar belakangan</string>
+    <string name="release_apk_printing">Struk dan tiket dapur dicetak langsung ke printer yang terhubung</string>
+    <string name="release_apk_stock">Stok bahan berkurang otomatis mengikuti resep setiap menu yang terjual</string>
+    <string name="release_apk_attendance">Absen karyawan lewat kode QR di tablet</string>
+</resources>

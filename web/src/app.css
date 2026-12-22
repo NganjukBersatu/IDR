@@ -1,0 +1,352 @@
+@import "tailwindcss";
+@import "@skeletonlabs/skeleton";
+@import "@skeletonlabs/skeleton-svelte";
+@import "@skeletonlabs/skeleton/themes/cerberus";
+@import "@fontsource/poppins/latin-400.css";
+@import "@fontsource/poppins/latin-500.css";
+@import "@fontsource/poppins/latin-600.css";
+@import "@fontsource/poppins/latin-700.css";
+@import "./styles/breakpoints.css";
+@import "./styles/motion.css";
+
+@theme {
+  --color-red-*: initial;
+  --color-orange-*: initial;
+  --color-amber-*: initial;
+  --color-yellow-*: initial;
+  --color-lime-*: initial;
+  --color-green-*: initial;
+  --color-emerald-*: initial;
+  --color-teal-*: initial;
+  --color-cyan-*: initial;
+  --color-sky-*: initial;
+  --color-blue-*: initial;
+  --color-indigo-*: initial;
+  --color-violet-*: initial;
+  --color-purple-*: initial;
+  --color-fuchsia-*: initial;
+  --color-pink-*: initial;
+  --color-rose-*: initial;
+  --color-gray-*: initial;
+  --color-zinc-*: initial;
+  --color-neutral-*: initial;
+  --color-stone-*: initial;
+  --color-mauve-*: initial;
+  --color-olive-*: initial;
+  --color-mist-*: initial;
+  --color-taupe-*: initial;
+
+  /* Satu-satunya huruf aplikasi: Poppins untuk semua teks, dari judul sampai isian. */
+  --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+
+  /*
+   * Skala teks kecil dinaikkan untuk semua pemakai, termasuk pembaca usia lanjut yang sulit membaca teks 12 px:
+   * keterangan 14 px dan isi 16 px. Judul (lg ke atas) tetap.
+   */
+  --text-xs: 0.875rem;
+  --text-xs--line-height: 1.25rem;
+  --text-sm: 1rem;
+  --text-sm--line-height: 1.5rem;
+
+  /* Teks menu di sidebar dan teks tombol: sama dengan teks isi. */
+  --text-nav: 1rem;
+  --text-nav--line-height: 1.5rem;
+  --text-control: 1rem;
+  --text-control--line-height: 1.5rem;
+
+  /* Catatan kaki di bawah tabel: satu tingkat di bawah teks kecil. */
+  --text-note: 0.8125rem;
+  --text-note--line-height: 1.125rem;
+  --text-display: 2rem;
+  --text-display--line-height: 2.5rem;
+
+  /* Palet merek berasal dari /brand.css yang disajikan server per toko; token di bawah hanya meneruskannya. */
+  /* Warna utama sebagai teks, garis, dan tanda: turunan yang selalu terbaca (lihat --brand-primary-ink); isiannya --color-brand-fill. */
+  --color-brand: var(--brand-primary-ink);
+  --color-brand-fill: var(--brand-primary);
+  /* Menu yang sedang dibuka: pil pekat, supaya tidak menyatu dengan kepala sidebar yang berisi warna utama. */
+  --color-nav-active: var(--brand-nav-active);
+  /* Tanda hias kecil (garis judul, batang judul kartu): warna utama yang cukup pekat untuk terlihat sebagai garis tipis di permukaan. */
+  --color-brand-mark: var(--brand-mark);
+  --color-nav-active-text: var(--brand-nav-active-text);
+  /* Warna utama pekat sebagai teks: turunan yang selalu terbaca (lihat --brand-primary-deep-ink); isiannya --color-brand-deep-fill. */
+  --color-brand-deep: var(--brand-primary-deep-ink);
+  --color-brand-deep-fill: var(--brand-primary-deep);
+  /* Tombol utama: hover dan ditekan menurunkan kecerahan warna utama (OKLCH) selangkah demi selangkah, supaya bedanya terlihat. */
+  --color-brand-hover: oklch(from var(--color-brand-fill) calc(l - 0.07) c h);
+  --color-brand-pressed: oklch(from var(--color-brand-fill) calc(l - 0.13) c h);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-accent-deep: var(--brand-accent-deep);
+  /* Teks di atas isian aksen: hampir hitam bila aksennya terang, hampir putih bila gelap, berapa pun palet tokonya. */
+  --color-brand-on-accent: oklch(from var(--brand-accent) clamp(0.16, (0.57 - l) * 1000, 0.98) 0.01 h);
+  --color-brand-accent-soft: var(--brand-accent-soft);
+  --color-brand-accent-line: var(--brand-accent-line);
+  --color-brand-soft: var(--brand-soft);
+  --color-brand-surface: var(--brand-surface);
+  --color-brand-tint: var(--brand-tint);
+  --color-brand-line: var(--brand-line);
+  /* Batas kotak isian: kontrol butuh minimal 3:1 terhadap latarnya, sedangkan garis pemisah sengaja samar. */
+  --color-brand-field: color-mix(in srgb, var(--brand-muted) 75%, var(--brand-surface));
+  --color-brand-page: var(--brand-page);
+  --color-brand-on: var(--brand-on-primary);
+  --color-brand-focus: var(--color-brand);
+  --color-brand-ink: var(--brand-ink);
+  --color-brand-ink-soft: var(--brand-ink-soft);
+  --color-brand-ink-line: var(--brand-ink-line);
+  --color-brand-muted: var(--brand-muted);
+  --color-chart-1: var(--chart-1);
+  /* Teks paling redup (petunjuk, keterangan tidak aktif): diturunkan dari teks sekunder ke arah permukaan, terang maupun gelap. */
+  --color-brand-faint: color-mix(in oklab, var(--brand-muted) 85%, var(--brand-surface));
+  /* Pratinjau kertas struk termal: kertas putih dan tinta hitam di mode terang maupun gelap, karena begitulah hasil cetaknya. */
+  --color-receipt-paper: #ffffff;
+  --color-receipt-ink: #111111;
+  --color-receipt-muted: #4b4b4b;
+  --color-receipt-line: #c8c8c8;
+
+  /* Warna status: dasar tetap, sedangkan teks (700) dan wadah (50, 200) diturunkan dari teks dan permukaan merek,
+     supaya terbaca di palet terang maupun gelap tanpa nilai kedua. */
+  --color-success-50: color-mix(in oklab, var(--status-success) 10%, var(--brand-surface));
+  --color-success-200: color-mix(in oklab, var(--status-success) 30%, var(--brand-surface));
+  --color-success-500: var(--status-success);
+  --color-success-700: color-mix(in oklab, var(--status-success) 45%, var(--brand-ink));
+  --color-info-50: color-mix(in oklab, var(--status-info) 10%, var(--brand-surface));
+  --color-info-200: color-mix(in oklab, var(--status-info) 30%, var(--brand-surface));
+  --color-info-500: var(--status-info);
+  --color-info-700: color-mix(in oklab, var(--status-info) 45%, var(--brand-ink));
+  --color-category-50: color-mix(in oklab, var(--status-category) 10%, var(--brand-surface));
+  --color-category-200: color-mix(in oklab, var(--status-category) 30%, var(--brand-surface));
+  --color-category-500: var(--status-category);
+  --color-category-700: color-mix(in oklab, var(--status-category) 45%, var(--brand-ink));
+  --color-danger-50: color-mix(in oklab, var(--status-danger) 10%, var(--brand-surface));
+  --color-danger-200: color-mix(in oklab, var(--status-danger) 30%, var(--brand-surface));
+  --color-danger-500: var(--status-danger);
+  --color-danger-700: color-mix(in oklab, var(--status-danger) 45%, var(--brand-ink));
+  --color-warning-50: color-mix(in oklab, var(--status-warning) 10%, var(--brand-surface));
+  --color-warning-200: color-mix(in oklab, var(--status-warning) 30%, var(--brand-surface));
+  --color-warning-500: var(--status-warning);
+  --color-warning-700: color-mix(in oklab, var(--status-warning) 45%, var(--brand-ink));
+  --color-danger-600: color-mix(in oklab, var(--status-danger) 80%, var(--brand-ink));
+  /* Tombol danger: isian padat memakai dasar merah dengan teks putih (6,5:1) di palet apa pun; hover dan ditekan menggelapkannya. */
+  --color-danger-hover: oklch(from var(--status-danger) calc(l - 0.06) c h);
+  --color-danger-pressed: oklch(from var(--status-danger) calc(l - 0.12) c h);
+}
+
+[data-theme='cerberus'] {
+  --typo-base--font-family: var(--font-sans);
+  --color-brand-light: var(--color-brand);
+  --color-brand-dark: var(--color-brand);
+  --color-brand-contrast-light: var(--brand-on-primary);
+  --color-brand-contrast-dark: var(--brand-on-primary);
+  /* Skala permukaan Skeleton (dialog, menu, kalender) dari permukaan ke teks merek, supaya ikut palet toko. */
+  --color-surface-50: color-mix(in oklch, var(--brand-ink) 0%, var(--brand-surface));
+  --color-surface-100: color-mix(in oklch, var(--brand-ink) 10%, var(--brand-surface));
+  --color-surface-200: color-mix(in oklch, var(--brand-ink) 20%, var(--brand-surface));
+  --color-surface-300: color-mix(in oklch, var(--brand-ink) 30%, var(--brand-surface));
+  --color-surface-400: color-mix(in oklch, var(--brand-ink) 40%, var(--brand-surface));
+  --color-surface-500: color-mix(in oklch, var(--brand-ink) 50%, var(--brand-surface));
+  --color-surface-600: color-mix(in oklch, var(--brand-ink) 60%, var(--brand-surface));
+  --color-surface-700: color-mix(in oklch, var(--brand-ink) 70%, var(--brand-surface));
+  --color-surface-800: color-mix(in oklch, var(--brand-ink) 80%, var(--brand-surface));
+  --color-surface-900: color-mix(in oklch, var(--brand-ink) 90%, var(--brand-surface));
+  --color-surface-950: color-mix(in oklch, var(--brand-ink) 100%, var(--brand-surface));
+
+  /* Tema Skeleton memberi warna status sendiri yang selalu terang; semuanya dikembalikan ke turunan merek di @theme. */
+  --color-success-50: color-mix(in oklab, var(--status-success) 10%, var(--brand-surface));
+  --color-success-200: color-mix(in oklab, var(--status-success) 30%, var(--brand-surface));
+  --color-success-700: color-mix(in oklab, var(--status-success) 45%, var(--brand-ink));
+  --color-success-500: var(--status-success);
+  --color-info-50: color-mix(in oklab, var(--status-info) 10%, var(--brand-surface));
+  --color-info-200: color-mix(in oklab, var(--status-info) 30%, var(--brand-surface));
+  --color-info-700: color-mix(in oklab, var(--status-info) 45%, var(--brand-ink));
+  --color-info-500: var(--status-info);
+  --color-category-50: color-mix(in oklab, var(--status-category) 10%, var(--brand-surface));
+  --color-category-200: color-mix(in oklab, var(--status-category) 30%, var(--brand-surface));
+  --color-category-700: color-mix(in oklab, var(--status-category) 45%, var(--brand-ink));
+  --color-category-500: var(--status-category);
+  --color-danger-50: color-mix(in oklab, var(--status-danger) 10%, var(--brand-surface));
+  --color-danger-200: color-mix(in oklab, var(--status-danger) 30%, var(--brand-surface));
+  --color-danger-700: color-mix(in oklab, var(--status-danger) 45%, var(--brand-ink));
+  --color-danger-500: var(--status-danger);
+  --color-warning-50: color-mix(in oklab, var(--status-warning) 10%, var(--brand-surface));
+  --color-warning-200: color-mix(in oklab, var(--status-warning) 30%, var(--brand-surface));
+  --color-warning-700: color-mix(in oklab, var(--status-warning) 45%, var(--brand-ink));
+  --color-warning-500: var(--status-warning);
+}
+
+:root {
+  /*
+   * Warna seri grafik dan bar porsi, bernuansa tanah (teal, terakota, emas pasir, sage, ...), terpisah dari merek supaya seri tetap berbeda
+   * di palet mana pun. Versi terang dipekatkan di OKLCH dengan rona yang sama sampai minimal 3:1 di atas putih dan latar halaman terang.
+   */
+  --chart-1: #369d8d;
+  --chart-2: #d77247;
+  --chart-3: #ab8924;
+  --chart-4: #779854;
+  --chart-5: #c37888;
+  --chart-6: #9486bd;
+  --chart-7: #5594ba;
+  --chart-8: #d9605a;
+  /* Dasar warna status; turunannya untuk teks dan wadah ada di @theme. */
+  --status-success: #0f766e;
+  --status-info: #1d4ed8;
+  --status-category: #6d28d9;
+  --status-danger: #b91c1c;
+  /* Amber keemasan (rona OKLCH 66°), cukup jauh dari merah bahaya (27,5°) supaya peringatan tidak terbaca sebagai bahaya. */
+  --status-warning: #a16207;
+  --topbar-height: 3.8125rem;
+  --sidebar-width: 16.5rem;
+  --sidebar-width-collapsed: 4rem;
+}
+
+@custom-variant dark (&:where([data-mode="dark"], [data-mode="dark"] *));
+
+/* Warna ilustrasi keadaan kosong (unDraw): warna asli gambar dipetakan ke token merek, sehingga ilustrasi ikut palet toko dan mode gelap. */
+:root {
+  --illustration-accent: var(--brand-primary);
+  --illustration-ink: var(--brand-ink);
+  --illustration-ink-soft: var(--brand-muted);
+  --illustration-line: var(--brand-line);
+  --illustration-tint: var(--brand-tint);
+  --illustration-paper: var(--brand-surface);
+}
+
+/* Warna utama yang terang (misalnya kuning) dipakai sebagai isian; sebagai teks atau garis kecerahannya dibatasi supaya terbaca di permukaan. */
+:root {
+  --brand-primary-ink: oklch(from var(--brand-primary) min(l, 0.5) c h);
+  --brand-primary-deep-ink: oklch(from var(--brand-primary-deep) min(l, 0.45) c h);
+  --brand-nav-active: var(--brand-ink);
+  --brand-nav-active-text: oklch(from var(--brand-primary) max(l, 0.85) c h);
+  --brand-mark: oklch(from var(--brand-primary) min(l, 0.78) c h);
+}
+
+:root[data-mode='dark'] {
+  --brand-primary-ink: oklch(from var(--brand-primary) max(l, 0.7) c h);
+  --brand-primary-deep-ink: oklch(from var(--brand-primary-deep) max(l, 0.75) c h);
+  --brand-nav-active: var(--brand-ink);
+  --brand-nav-active-text: var(--brand-surface);
+  --brand-mark: var(--brand-primary-ink);
+}
+
+
+/* Di permukaan gelap warna seri aslinya sudah 4,7:1 ke atas, jadi versi terang yang lebih pekat tidak dipakai. */
+:root[data-mode='dark'] {
+  --chart-1: #4fb3a2;
+  --chart-2: #e07a4f;
+  --chart-3: #e3c062;
+  --chart-4: #9dbf7a;
+  --chart-5: #d98c9c;
+  --chart-6: #a99bd4;
+  --chart-7: #6fafd6;
+  --chart-8: #d9605a;
+}
+
+@layer base {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]):not([type="file"]),
+  select,
+  textarea {
+    color: var(--color-brand-ink);
+    background-color: var(--color-brand-surface);
+  }
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--color-brand-faint);
+    opacity: 1;
+  }
+}
+
+table {
+  max-width: 100%;
+}
+
+.table-wrapper,
+.overflow-x-auto {
+  -webkit-overflow-scrolling: touch;
+}
+
+input, select, textarea {
+  max-width: 100%;
+}
+
+@media (pointer: coarse) {
+  input, select, textarea {
+    font-size: max(1rem, 16px);
+  }
+}
+
+/* Target sentuh 44 px hanya di layar sentuh; dengan mouse, ukuran tombol mengikuti kelasnya sendiri. */
+@media (pointer: coarse) {
+  button, .btn, [role="button"] {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+[role="switch"] {
+  min-height: 0;
+  min-width: 0;
+}
+
+iframe {
+  max-width: 100%;
+  border: 0;
+}
+
+pre, code {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+/* Hanya min-width; max-width di sini akan menimpa max-w-* pada modal dan kartu. */
+[class*="flex"] > *,
+[class*="grid"] > * {
+  min-width: 0;
+}
+
+@supports (padding: max(0px)) {
+  .safe-top { padding-top: max(1rem, env(safe-area-inset-top)); }
+  .safe-bottom { padding-bottom: max(1rem, env(safe-area-inset-bottom)); }
+  .safe-left { padding-left: max(1rem, env(safe-area-inset-left)); }
+  .safe-right { padding-right: max(1rem, env(safe-area-inset-right)); }
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #94a3b8 #f1f5f9;
+}
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+*::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+*::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 9999px;
+  border: 2px solid #f1f5f9;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+/* Placeholder for content that is loading: a soft light sweeps across it. */
+@keyframes skeleton-sweep {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+.skeleton-shimmer {
+  background-color: #e2e8f0;
+  background-image: linear-gradient(90deg, transparent 0%, rgb(255 255 255 / 0.7) 50%, transparent 100%);
+  background-size: 200% 100%;
+  background-repeat: no-repeat;
+  animation: skeleton-sweep 1.4s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .skeleton-shimmer {
+    animation: none;
+  }
+}

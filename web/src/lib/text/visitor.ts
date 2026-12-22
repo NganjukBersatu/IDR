@@ -1,0 +1,32 @@
+/** The sentences of the report of visitors: by category, by gender, and the trend per date. */
+export const visitorText = {
+	notRecorded: 'Tidak dicatat',
+	group: 'Kelompok',
+	averagePerReceipt: 'Rata-rata per struk',
+	today: 'Hari ini',
+	yesterday: 'Kemarin',
+	validTransactions: 'Transaksi sah',
+	periodTotal: 'Total periode',
+	categoryRecorded: 'Kategori tercatat',
+	genderRecorded: 'Jenis kelamin tercatat',
+	perGender: 'Per jenis kelamin',
+	genderNote: 'Jenis kelamin pemesan, bukan jumlah orang dalam rombongan. Dicatat {count} dari {total} transaksi.',
+	unrecordedTitle: 'Kenapa sebagian jatuh ke Tidak dicatat',
+	unrecordedNote:
+		'Kategori dan jenis kelamin pengunjung diisi kasir di perangkat saat membuat pesanan, dan isian itu opsional. Pesanan yang tidak diisi masuk ke Tidak dicatat; itu berarti isiannya kosong, bukan datanya rusak. Kategori tercatat {category} dari {total} transaksi, jenis kelamin tercatat {gender} dari {total}.',
+	noData: 'Belum ada data.',
+	perCategory: 'Per kategori pengunjung',
+	categoryNote: 'Kategori dicatat sekali per pesanan. Dicatat {count} dari {total} transaksi.',
+	trendTitle: 'Tren per tanggal',
+	dailyRevenue: 'Omzet harian',
+	chartSummary: 'Grafik batang per tanggal. Menampilkan jumlah transaksi ditumpuk menurut jenis kelamin atau kategori pengunjung, atau omzet harian. Angka lengkapnya ada pada tabel di bawah.',
+	perDate: 'Per tanggal',
+	newestFirst: 'Terbaru di atas',
+	footnote: 'Transaksi batal tidak dihitung. "Tidak dicatat" berarti kasir tidak mengisi kategori atau jenis kelamin pada transaksi itu. Mengikuti cabang yang dipilih; tanpa pilihan cabang, angkanya gabungan semua cabang.',
+	chartSize: 'Ukuran grafik',
+	chartGroup: 'Kelompok grafik',
+	gender: 'Jenis kelamin',
+	stackedBy: 'Transaksi ditumpuk menurut {dimension}',
+	ofTransactions: '{count} dari {total} transaksi',
+	transactionCount: '{count} transaksi'
+} as const;

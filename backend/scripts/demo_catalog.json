@@ -1,0 +1,1966 @@
+{
+ "branch_name": "Cabang Pusat",
+ "opening_cash": 500000,
+ "shifts": [
+  [
+   "09:00",
+   "15:00"
+  ],
+  [
+   "15:00",
+   "21:00"
+  ]
+ ],
+ "orders_per_session": [
+  20,
+  35
+ ],
+ "branch": {
+  "address": "Jl. Contoh No. 1, Jakarta Pusat",
+  "phone": "",
+  "latitude": -6.175392,
+  "longitude": 106.827153,
+  "attendance_radius_meters": 100,
+  "receipt_greeting": "Terima kasih atas kunjungan Anda. Sampai jumpa lagi.",
+  "complaint_number": "",
+  "social": [],
+  "wifi": [
+   {
+    "area": "Ruang makan",
+    "ssid": "Tamu"
+   }
+  ],
+  "wifi_password": "selamatdatang"
+ },
+ "payment_notes": {
+  "qris": "Pindai kode QRIS, lalu tunjukkan bukti bayar kepada kasir.",
+  "debit": "Kartu debit dan kredit semua bank melalui mesin EDC di kasir.",
+  "transfer": "Transfer ke rekening yang tertera, lalu tunjukkan bukti transfer kepada kasir."
+ },
+ "variant_groups": [
+  {
+   "name": "Level Pedas",
+   "required": true,
+   "choices": [
+    {
+     "name": "Tidak Pedas",
+     "weight": 30,
+     "recipe": []
+    },
+    {
+     "name": "Sedang",
+     "weight": 45,
+     "recipe": [
+      [
+       "Cabai Rawit",
+       "5"
+      ]
+     ]
+    },
+    {
+     "name": "Pedas",
+     "weight": 25,
+     "recipe": [
+      [
+       "Cabai Rawit",
+       "12"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Penyajian",
+   "required": true,
+   "choices": [
+    {
+     "name": "Dingin",
+     "weight": 70,
+     "recipe": [
+      [
+       "Es Batu",
+       "150"
+      ]
+     ]
+    },
+    {
+     "name": "Panas",
+     "weight": 30,
+     "recipe": []
+    }
+   ]
+  }
+ ],
+ "extras": [
+  {
+   "name": "Telur Ceplok",
+   "price": 4000,
+   "rate": "0.25",
+   "recipe": [
+    [
+     "Telur",
+     "1"
+    ]
+   ]
+  },
+  {
+   "name": "Keju Parut",
+   "price": 5000,
+   "rate": "0.15",
+   "recipe": [
+    [
+     "Keju Cheddar",
+     "15"
+    ]
+   ]
+  },
+  {
+   "name": "Nasi Tambahan",
+   "price": 5000,
+   "rate": "0.2",
+   "recipe": [
+    [
+     "Beras",
+     "100"
+    ]
+   ]
+  }
+ ],
+ "promotions": [
+  {
+   "name": "Hemat Bersama",
+   "description": "Potongan 10% untuk belanja minimal Rp100.000.",
+   "discount_type": "persen",
+   "value": 10,
+   "minimum_spend": 100000,
+   "rate": "0.3"
+  },
+  {
+   "name": "Potongan Rp5.000",
+   "description": "Potongan Rp5.000 untuk belanja minimal Rp50.000.",
+   "discount_type": "nominal",
+   "value": 5000,
+   "minimum_spend": 50000,
+   "rate": "0.15"
+  }
+ ],
+ "menu_categories": [
+  {
+   "name": "Makanan",
+   "station": "kitchen",
+   "menus": [
+    {
+     "name": "Nasi Goreng Spesial",
+     "price": 25000,
+     "weight": 12,
+     "image": null,
+     "recipe": [
+      [
+       "Beras",
+       "120"
+      ],
+      [
+       "Telur",
+       "1"
+      ],
+      [
+       "Bawang Merah",
+       "10"
+      ],
+      [
+       "Kecap Manis",
+       "15"
+      ]
+     ],
+     "variant_groups": [
+      "Level Pedas"
+     ],
+     "extras": [
+      "Telur Ceplok"
+     ]
+    },
+    {
+     "name": "Mie Goreng",
+     "price": 22000,
+     "weight": 9,
+     "image": null,
+     "recipe": [
+      [
+       "Mie Telur",
+       "100"
+      ],
+      [
+       "Telur",
+       "1"
+      ],
+      [
+       "Sawi Hijau",
+       "30"
+      ],
+      [
+       "Kecap Manis",
+       "15"
+      ]
+     ],
+     "variant_groups": [
+      "Level Pedas"
+     ],
+     "extras": [
+      "Telur Ceplok"
+     ]
+    },
+    {
+     "name": "Ayam Goreng",
+     "price": 28000,
+     "weight": 10,
+     "image": null,
+     "recipe": [
+      [
+       "Ayam Potong",
+       "1"
+      ],
+      [
+       "Tepung Bumbu",
+       "30"
+      ]
+     ],
+     "variant_groups": [
+      "Level Pedas"
+     ],
+     "extras": [
+      "Nasi Tambahan"
+     ]
+    },
+    {
+     "name": "Nasi Ayam Bakar",
+     "price": 30000,
+     "weight": 7,
+     "image": null,
+     "recipe": [
+      [
+       "Beras",
+       "120"
+      ],
+      [
+       "Ayam Potong",
+       "1"
+      ],
+      [
+       "Kecap Manis",
+       "20"
+      ]
+     ],
+     "variant_groups": [
+      "Level Pedas"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Camilan",
+   "station": "kitchen",
+   "menus": [
+    {
+     "name": "Kentang Goreng",
+     "price": 18000,
+     "weight": 8,
+     "image": null,
+     "recipe": [
+      [
+       "Kentang Beku",
+       "150"
+      ]
+     ],
+     "extras": [
+      "Keju Parut"
+     ]
+    },
+    {
+     "name": "Pisang Goreng",
+     "price": 15000,
+     "weight": 6,
+     "image": null,
+     "recipe": [
+      [
+       "Pisang",
+       "2"
+      ],
+      [
+       "Tepung Bumbu",
+       "30"
+      ]
+     ],
+     "extras": [
+      "Keju Parut"
+     ]
+    },
+    {
+     "name": "Roti Bakar",
+     "price": 17000,
+     "weight": 5,
+     "image": null,
+     "recipe": [
+      [
+       "Roti Tawar",
+       "2"
+      ],
+      [
+       "Mentega",
+       "10"
+      ],
+      [
+       "Selai Cokelat",
+       "20"
+      ]
+     ],
+     "extras": [
+      "Keju Parut"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Minuman",
+   "station": "bar",
+   "menus": [
+    {
+     "name": "Teh Manis",
+     "price": 6000,
+     "weight": 14,
+     "image": null,
+     "recipe": [
+      [
+       "Teh Celup",
+       "1"
+      ],
+      [
+       "Gula Pasir",
+       "20"
+      ]
+     ],
+     "variant_groups": [
+      "Penyajian"
+     ]
+    },
+    {
+     "name": "Jeruk Peras",
+     "price": 9000,
+     "weight": 8,
+     "image": null,
+     "recipe": [
+      [
+       "Jeruk Peras",
+       "3"
+      ],
+      [
+       "Gula Pasir",
+       "20"
+      ]
+     ],
+     "variant_groups": [
+      "Penyajian"
+     ]
+    },
+    {
+     "name": "Kopi Susu",
+     "price": 15000,
+     "weight": 8,
+     "image": null,
+     "recipe": [
+      [
+       "Kopi Bubuk",
+       "15"
+      ],
+      [
+       "Susu Kental Manis",
+       "30"
+      ]
+     ],
+     "variant_groups": [
+      "Penyajian"
+     ]
+    },
+    {
+     "name": "Cokelat Susu",
+     "price": 15000,
+     "weight": 4,
+     "image": null,
+     "recipe": [
+      [
+       "Cokelat Bubuk",
+       "25"
+      ],
+      [
+       "Susu Segar",
+       "150"
+      ],
+      [
+       "Gula Pasir",
+       "10"
+      ]
+     ],
+     "variant_groups": [
+      "Penyajian"
+     ]
+    },
+    {
+     "name": "Air Mineral",
+     "price": 5000,
+     "weight": 8,
+     "image": null,
+     "recipe": [
+      [
+       "Air Mineral 600 ml",
+       "1"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "ingredient_categories": [
+  "Bahan Pokok",
+  "Daging, Telur, dan Susu",
+  "Sayur dan Buah",
+  "Bumbu dan Saus",
+  "Minuman",
+  "Kemasan dan Operasional"
+ ],
+ "ingredients": [
+  {
+   "name": "Beras",
+   "category": "Bahan Pokok",
+   "unit": "gram",
+   "package_price": 70000,
+   "package_size": 5000,
+   "minimum": 10000,
+   "shrink_tolerance": 2,
+   "active": true,
+   "indirect": false,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "50000",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-22500",
+     null
+    ],
+    [
+     18,
+     "masuk",
+     "30000",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-25000",
+     null
+    ],
+    [
+     6,
+     "masuk",
+     "25000",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-17500",
+     null
+    ],
+    [
+     4,
+     "rusak",
+     "-500",
+     "hama"
+    ]
+   ]
+  },
+  {
+   "name": "Mie Telur",
+   "category": "Bahan Pokok",
+   "unit": "gram",
+   "package_price": 30000,
+   "package_size": 1000,
+   "minimum": 2000,
+   "shrink_tolerance": 2,
+   "active": true,
+   "indirect": false,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "8000",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-3600",
+     null
+    ],
+    [
+     18,
+     "masuk",
+     "4800",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-4000",
+     null
+    ],
+    [
+     6,
+     "masuk",
+     "4000",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-2800",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Tepung Bumbu",
+   "category": "Bahan Pokok",
+   "unit": "gram",
+   "package_price": 28000,
+   "package_size": 1000,
+   "minimum": 2000,
+   "shrink_tolerance": 2,
+   "active": true,
+   "indirect": false,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "8000",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-3600",
+     null
+    ],
+    [
+     18,
+     "masuk",
+     "4800",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-4000",
+     null
+    ],
+    [
+     6,
+     "masuk",
+     "4000",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-2800",
+     null
+    ],
+    [
+     4,
+     "rusak",
+     "-200",
+     "tumpah"
+    ]
+   ]
+  },
+  {
+   "name": "Roti Tawar",
+   "category": "Bahan Pokok",
+   "unit": "pcs",
+   "package_price": 18000,
+   "package_size": 20,
+   "minimum": 20,
+   "shrink_tolerance": 0,
+   "active": true,
+   "indirect": false,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "80",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-36",
+     null
+    ],
+    [
+     18,
+     "masuk",
+     "48",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-40",
+     null
+    ],
+    [
+     6,
+     "masuk",
+     "40",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-28",
+     null
+    ],
+    [
+     3,
+     "rusak",
+     "-4",
+     "kedaluwarsa"
+    ]
+   ]
+  },
+  {
+   "name": "Kentang Beku",
+   "category": "Bahan Pokok",
+   "unit": "gram",
+   "package_price": 45000,
+   "package_size": 1000,
+   "minimum": 3000,
+   "shrink_tolerance": 2,
+   "active": true,
+   "indirect": false,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "10000",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-4500",
+     null
+    ],
+    [
+     18,
+     "masuk",
+     "6000",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-5000",
+     null
+    ],
+    [
+     6,
+     "masuk",
+     "5000",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-3500",
+     null
+    ],
+    [
+     5,
+     "rusak",
+     "-300",
+     "listrik"
+    ]
+   ]
+  },
+  {
+   "name": "Ayam Potong",
+   "category": "Daging, Telur, dan Susu",
+   "unit": "pcs",
+   "package_price": 40000,
+   "package_size": 8,
+   "minimum": 16,
+   "shrink_tolerance": 1,
+   "active": true,
+   "indirect": false,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "120",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-54",
+     null
+    ],
+    [
+     18,
+     "masuk",
+     "72",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-60",
+     null
+    ],
+    [
+     6,
+     "masuk",
+     "60",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-42",
+     null
+    ],
+    [
+     4,
+     "rusak",
+     "-2",
+     "busuk"
+    ]
+   ]
+  },
+  {
+   "name": "Telur",
+   "category": "Daging, Telur, dan Susu",
+   "unit": "pcs",
+   "package_price": 55000,
+   "package_size": 30,
+   "minimum": 30,
+   "shrink_tolerance": 2,
+   "active": true,
+   "indirect": false,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "180",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-81",
+     null
+    ],
+    [
+     18,
+     "masuk",
+     "108",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-90",
+     null
+    ],
+    [
+     6,
+     "masuk",
+     "90",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-63",
+     null
+    ],
+    [
+     3,
+     "rusak",
+     "-3",
+     "tumpah"
+    ]
+   ]
+  },
+  {
+   "name": "Keju Cheddar",
+   "category": "Daging, Telur, dan Susu",
+   "unit": "gram",
+   "package_price": 45000,
+   "package_size": 500,
+   "minimum": 500,
+   "shrink_tolerance": 2,
+   "active": true,
+   "indirect": false,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "1500",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-675",
+     null
+    ],
+    [
+     18,
+     "masuk",
+     "900",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-750",
+     null
+    ],
+    [
+     6,
+     "masuk",
+     "750",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-525",
+     null
+    ],
+    [
+     8,
+     "rnd",
+     "-60",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Mentega",
+   "category": "Daging, Telur, dan Susu",
+   "unit": "gram",
+   "package_price": 30000,
+   "package_size": 500,
+   "minimum": 250,
+   "shrink_tolerance": 2,
+   "active": true,
+   "indirect": false,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "1000",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-450",
+     null
+    ],
+    [
+     18,
+     "masuk",
+     "600",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-500",
+     null
+    ],
+    [
+     6,
+     "masuk",
+     "500",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-350",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Susu Segar",
+   "category": "Daging, Telur, dan Susu",
+   "unit": "ml",
+   "package_price": 18000,
+   "package_size": 1000,
+   "minimum": 2000,
+   "shrink_tolerance": 3,
+   "active": true,
+   "indirect": false,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "6000",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-2700",
+     null
+    ],
+    [
+     18,
+     "masuk",
+     "3600",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-3000",
+     null
+    ],
+    [
+     6,
+     "masuk",
+     "3000",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-2100",
+     null
+    ],
+    [
+     3,
+     "rusak",
+     "-500",
+     "kedaluwarsa"
+    ]
+   ]
+  },
+  {
+   "name": "Susu Kental Manis",
+   "category": "Daging, Telur, dan Susu",
+   "unit": "gram",
+   "package_price": 14000,
+   "package_size": 500,
+   "minimum": 500,
+   "shrink_tolerance": 2,
+   "active": true,
+   "indirect": false,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "2000",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-900",
+     null
+    ],
+    [
+     18,
+     "masuk",
+     "1200",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-1000",
+     null
+    ],
+    [
+     6,
+     "masuk",
+     "1000",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-700",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Sawi Hijau",
+   "category": "Sayur dan Buah",
+   "unit": "gram",
+   "package_price": 15000,
+   "package_size": 1000,
+   "minimum": 500,
+   "shrink_tolerance": 8,
+   "active": true,
+   "indirect": false,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "3000",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-1350",
+     null
+    ],
+    [
+     18,
+     "masuk",
+     "1800",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-1500",
+     null
+    ],
+    [
+     6,
+     "masuk",
+     "1500",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-1050",
+     null
+    ],
+    [
+     2,
+     "rusak",
+     "-150",
+     "busuk"
+    ]
+   ]
+  },
+  {
+   "name": "Bawang Merah",
+   "category": "Sayur dan Buah",
+   "unit": "gram",
+   "package_price": 40000,
+   "package_size": 1000,
+   "minimum": 500,
+   "shrink_tolerance": 4,
+   "active": true,
+   "indirect": false,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "2000",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-900",
+     null
+    ],
+    [
+     18,
+     "masuk",
+     "1200",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-1000",
+     null
+    ],
+    [
+     6,
+     "masuk",
+     "1000",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-700",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Cabai Rawit",
+   "category": "Sayur dan Buah",
+   "unit": "gram",
+   "package_price": 60000,
+   "package_size": 1000,
+   "minimum": 500,
+   "shrink_tolerance": 5,
+   "active": true,
+   "indirect": false,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "1500",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-675",
+     null
+    ],
+    [
+     18,
+     "masuk",
+     "900",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-750",
+     null
+    ],
+    [
+     6,
+     "masuk",
+     "750",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-525",
+     null
+    ],
+    [
+     4,
+     "rusak",
+     "-60",
+     "busuk"
+    ]
+   ]
+  },
+  {
+   "name": "Pisang",
+   "category": "Sayur dan Buah",
+   "unit": "pcs",
+   "package_price": 25000,
+   "package_size": 15,
+   "minimum": 15,
+   "shrink_tolerance": 5,
+   "active": true,
+   "indirect": false,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "60",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-27",
+     null
+    ],
+    [
+     18,
+     "masuk",
+     "36",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-30",
+     null
+    ],
+    [
+     6,
+     "masuk",
+     "30",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-21",
+     null
+    ],
+    [
+     3,
+     "rusak",
+     "-3",
+     "busuk"
+    ]
+   ]
+  },
+  {
+   "name": "Jeruk Peras",
+   "category": "Sayur dan Buah",
+   "unit": "pcs",
+   "package_price": 20000,
+   "package_size": 20,
+   "minimum": 80,
+   "shrink_tolerance": 5,
+   "active": true,
+   "indirect": false,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "80",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-36",
+     null
+    ],
+    [
+     18,
+     "masuk",
+     "48",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-40",
+     null
+    ],
+    [
+     6,
+     "masuk",
+     "40",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-28",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Kecap Manis",
+   "category": "Bumbu dan Saus",
+   "unit": "ml",
+   "package_price": 25000,
+   "package_size": 1000,
+   "minimum": 500,
+   "shrink_tolerance": 2,
+   "active": true,
+   "indirect": false,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "3000",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-1350",
+     null
+    ],
+    [
+     18,
+     "masuk",
+     "1800",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-1500",
+     null
+    ],
+    [
+     6,
+     "masuk",
+     "1500",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-1050",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Selai Cokelat",
+   "category": "Bumbu dan Saus",
+   "unit": "gram",
+   "package_price": 35000,
+   "package_size": 350,
+   "minimum": 350,
+   "shrink_tolerance": 2,
+   "active": true,
+   "indirect": false,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "1400",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-630",
+     null
+    ],
+    [
+     18,
+     "masuk",
+     "840",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-700",
+     null
+    ],
+    [
+     6,
+     "masuk",
+     "700",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-490",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Gula Pasir",
+   "category": "Bumbu dan Saus",
+   "unit": "gram",
+   "package_price": 16000,
+   "package_size": 1000,
+   "minimum": 2000,
+   "shrink_tolerance": 2,
+   "active": true,
+   "indirect": false,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "10000",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-4500",
+     null
+    ],
+    [
+     18,
+     "masuk",
+     "6000",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-5000",
+     null
+    ],
+    [
+     6,
+     "masuk",
+     "5000",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-3500",
+     null
+    ],
+    [
+     1,
+     "penyesuaian",
+     "-150",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Teh Celup",
+   "category": "Minuman",
+   "unit": "pcs",
+   "package_price": 10000,
+   "package_size": 25,
+   "minimum": 25,
+   "shrink_tolerance": 0,
+   "active": true,
+   "indirect": false,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "150",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-68",
+     null
+    ],
+    [
+     18,
+     "masuk",
+     "90",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-75",
+     null
+    ],
+    [
+     6,
+     "masuk",
+     "75",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-52",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Kopi Bubuk",
+   "category": "Minuman",
+   "unit": "gram",
+   "package_price": 80000,
+   "package_size": 1000,
+   "minimum": 500,
+   "shrink_tolerance": 2,
+   "active": true,
+   "indirect": false,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "2000",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-900",
+     null
+    ],
+    [
+     18,
+     "masuk",
+     "1200",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-1000",
+     null
+    ],
+    [
+     6,
+     "masuk",
+     "1000",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-700",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Cokelat Bubuk",
+   "category": "Minuman",
+   "unit": "gram",
+   "package_price": 62000,
+   "package_size": 1000,
+   "minimum": 1000,
+   "shrink_tolerance": 2,
+   "active": true,
+   "indirect": false,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "1000",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-450",
+     null
+    ],
+    [
+     18,
+     "masuk",
+     "600",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-500",
+     null
+    ],
+    [
+     6,
+     "masuk",
+     "500",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-350",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Air Mineral 600 ml",
+   "category": "Minuman",
+   "unit": "pcs",
+   "package_price": 48000,
+   "package_size": 24,
+   "minimum": 24,
+   "shrink_tolerance": 0,
+   "active": true,
+   "indirect": false,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "96",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-43",
+     null
+    ],
+    [
+     18,
+     "masuk",
+     "58",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-48",
+     null
+    ],
+    [
+     6,
+     "masuk",
+     "48",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-34",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Es Batu",
+   "category": "Minuman",
+   "unit": "gram",
+   "package_price": 12000,
+   "package_size": 5000,
+   "minimum": 10000,
+   "shrink_tolerance": 5,
+   "active": true,
+   "indirect": false,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "40000",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-18000",
+     null
+    ],
+    [
+     18,
+     "masuk",
+     "24000",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-20000",
+     null
+    ],
+    [
+     6,
+     "masuk",
+     "20000",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-14000",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Minyak Goreng",
+   "category": "Kemasan dan Operasional",
+   "unit": "ml",
+   "package_price": 38000,
+   "package_size": 2000,
+   "minimum": 3000,
+   "shrink_tolerance": 3,
+   "active": true,
+   "indirect": true,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "10000",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-4500",
+     "masak"
+    ],
+    [
+     18,
+     "masuk",
+     "6000",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-5000",
+     "masak"
+    ],
+    [
+     6,
+     "masuk",
+     "5000",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-3500",
+     "masak"
+    ]
+   ]
+  },
+  {
+   "name": "Gas LPG 12 kg",
+   "category": "Kemasan dan Operasional",
+   "unit": "pcs",
+   "package_price": 210000,
+   "package_size": 1,
+   "minimum": 1,
+   "shrink_tolerance": 0,
+   "active": true,
+   "indirect": true,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "4",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-2",
+     "masak"
+    ],
+    [
+     18,
+     "masuk",
+     "2",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-2",
+     "masak"
+    ],
+    [
+     6,
+     "masuk",
+     "2",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-1",
+     "masak"
+    ]
+   ]
+  },
+  {
+   "name": "Kotak Makan Kertas",
+   "category": "Kemasan dan Operasional",
+   "unit": "pcs",
+   "package_price": 75000,
+   "package_size": 100,
+   "minimum": 100,
+   "shrink_tolerance": 0,
+   "active": true,
+   "indirect": true,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "300",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-135",
+     "lainnya"
+    ],
+    [
+     18,
+     "masuk",
+     "180",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-150",
+     "lainnya"
+    ],
+    [
+     6,
+     "masuk",
+     "150",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-105",
+     "lainnya"
+    ]
+   ]
+  },
+  {
+   "name": "Gelas Plastik",
+   "category": "Kemasan dan Operasional",
+   "unit": "pcs",
+   "package_price": 45000,
+   "package_size": 50,
+   "minimum": 50,
+   "shrink_tolerance": 0,
+   "active": true,
+   "indirect": true,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "300",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-135",
+     "lainnya"
+    ],
+    [
+     18,
+     "masuk",
+     "180",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-150",
+     "lainnya"
+    ],
+    [
+     6,
+     "masuk",
+     "150",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-105",
+     "lainnya"
+    ]
+   ]
+  },
+  {
+   "name": "Tisu",
+   "category": "Kemasan dan Operasional",
+   "unit": "pcs",
+   "package_price": 15000,
+   "package_size": 10,
+   "minimum": 5,
+   "shrink_tolerance": 0,
+   "active": true,
+   "indirect": true,
+   "moves": [
+    [
+     30,
+     "masuk",
+     "20",
+     null
+    ],
+    [
+     24,
+     "keluar",
+     "-9",
+     "lainnya"
+    ],
+    [
+     18,
+     "masuk",
+     "12",
+     null
+    ],
+    [
+     12,
+     "keluar",
+     "-10",
+     "lainnya"
+    ],
+    [
+     6,
+     "masuk",
+     "10",
+     null
+    ],
+    [
+     2,
+     "keluar",
+     "-7",
+     "lainnya"
+    ]
+   ]
+  }
+ ],
+ "expenses": [
+  {
+   "name": "Beras, mie, dan tepung",
+   "min": 100000,
+   "max": 300000
+  },
+  {
+   "name": "Ayam dan telur",
+   "min": 150000,
+   "max": 400000
+  },
+  {
+   "name": "Sayur, buah, dan bumbu dapur",
+   "min": 60000,
+   "max": 180000
+  },
+  {
+   "name": "Susu, kopi, dan teh",
+   "min": 80000,
+   "max": 200000
+  },
+  {
+   "name": "Minyak goreng",
+   "min": 76000,
+   "max": 152000
+  },
+  {
+   "name": "Gas LPG 12 kg",
+   "min": 210000,
+   "max": 210000
+  },
+  {
+   "name": "Es batu",
+   "min": 20000,
+   "max": 50000
+  },
+  {
+   "name": "Kemasan bawa pulang",
+   "min": 50000,
+   "max": 120000
+  }
+ ]
+}

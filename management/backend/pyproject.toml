@@ -1,0 +1,18 @@
+[tool.ruff]
+line-length = 200
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "ANN", "S", "SIM", "RET"]
+# B008: Depends di nilai bawaan adalah pola resmi FastAPI. S101: assert hanya dipakai untuk mempersempit tipe yang sudah dijamin pendaftarannya.
+ignore = ["B008", "S101"]
+
+[tool.ruff.lint.per-file-ignores]
+"alembic/versions/*" = ["S608"]
+
+[tool.pyright]
+include = ["app", "alembic"]
+pythonVersion = "3.11"
+typeCheckingMode = "strict"
+reportMissingTypeStubs = false
+reportUnknownMemberType = false

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="failure_unreachable">Tidak dapat terhubung ke sistem. Periksa jaringan perangkat.</string>
+    <string name="failure_timeout">Sistem tidak menjawab tepat waktu. Coba lagi.</string>
+    <string name="failure_secure">Sambungan aman ke sistem gagal. Periksa tanggal dan jam perangkat.</string>
+    <string name="failure_unexpected">Terjadi gangguan pada aplikasi. Coba lagi. Jika berlanjut, hubungi admin.</string>
+    <string name="failure_server">Layanan sedang mengalami gangguan. Coba lagi beberapa saat lagi. Jika berlanjut, hubungi admin.</string>
+    <string name="failure_not_found">Data yang diminta tidak ditemukan. Coba lagi. Jika berlanjut, perbarui aplikasi atau hubungi admin.</string>
+    <string name="failure_unauthorized">Sesi karyawan berakhir. Pindai QR lagi.</string>
+    <string name="failure_rejected">Permintaan tidak dapat diproses. Ulangi dari awal. Jika tetap gagal, hubungi admin.</string>
+    <string name="failure_login_invalid">Nama pengguna atau kata sandi salah. Periksa lagi, lalu coba ulang.</string>
+    <string name="failure_login_inactive">Akun ini tidak aktif. Hubungi admin atau pemilik toko.</string>
+    <string name="failure_login_empty">Isi nama pengguna dan kata sandi, lalu coba lagi.</string>
+    <string name="orders_refresh_failed">Gagal menyegarkan. Data mungkin sudah usang.</string>
+    <string name="session_offline">Buka dan tutup sesi membutuhkan jaringan.</string>
+    <string name="receipt_print_failed">Struk belum tercetak: %1$s.</string>
+    <string name="receipt_printer_unpaired">Struk belum tercetak karena printer %1$s belum dipasang. Pasang di menu Printer, lalu cetak ulang dari tab Kasir di Papan Penyiapan.</string>
+    <string name="receipt_printer_unpaired_history">Struk belum tercetak karena printer %1$s belum dipasang. Pasang di menu Printer, lalu cetak ulang dari Riwayat Pesanan.</string>
+</resources>

@@ -1,0 +1,26 @@
+/** Kalimat laporan Pajak: ringkasan per hari dan transaksi satu hari. */
+export const taxReportText = {
+	title: 'Pajak',
+	description: 'Pajak penjualan yang terkumpul per hari pada cabang dan periode terpilih.',
+	exportTitle: 'Laporan Pajak',
+	totalTax: 'Total pajak',
+	sales: 'Penjualan',
+	withoutTax: 'Tanpa pajak',
+	paid: 'Total dibayar',
+	paidByCustomers: 'Total dibayar pelanggan',
+	salesPlusTax: 'Penjualan ditambah pajak',
+	date: 'Tanggal',
+	time: 'Waktu',
+	cashier: 'Kasir',
+	perDayTitle: 'Pajak per hari',
+	perDayDescription: 'Pilih satu tanggal untuk melihat transaksinya. Transaksi yang dibatalkan tidak dihitung.',
+	noSales: 'Belum ada penjualan pada periode ini.',
+	dayTitle: 'Pajak {day}',
+	dayDescription: 'Transaksi yang membentuk pajak pada hari ini.',
+	invalidDay: 'Tanggal tidak dikenali',
+	transactionsTitle: 'Transaksi',
+	transactionsDescription: 'Pilih satu transaksi untuk membuka struknya.',
+	transactionsLoading: 'Memuat transaksi',
+	noTransactions: 'Tidak ada transaksi pada tanggal ini.',
+	loadFailed: 'Transaksi tidak bisa dimuat.'
+};

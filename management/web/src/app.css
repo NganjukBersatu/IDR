@@ -1,0 +1,25 @@
+/* Token, tema, dan gaya dasar web admin POS; Management tidak punya gaya sendiri supaya tampilannya sama persis. */
+@import "../pos-web/src/app.css";
+/* pos-web ada di .gitignore (hasil render), yang dilewati pemindaian otomatis Tailwind, jadi kelas komponennya didaftarkan eksplisit. */
+@source "../pos-web/src";
+@source "./";
+
+/* Cetak: hanya isi halaman yang tercetak, utuh sampai akhir, tanpa menu, tombol, dan warna latar. */
+@media print {
+	aside,
+	[data-mobile-header],
+	button {
+		display: none !important;
+	}
+	html,
+	body,
+	[data-app-frame],
+	[data-app-frame] > main,
+	[data-page-scroll] {
+		display: block !important;
+		height: auto !important;
+		overflow: visible !important;
+		padding: 0 !important;
+		background: none !important;
+	}
+}

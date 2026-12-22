@@ -1,0 +1,6 @@
+PERMISSION_MANAGE = "cabang.kelola"
+
+DEFAULT_SECTION = "kasir"
+WAITING_STATUS = "menunggu"
+MAX_NAME_LENGTH = 80
+NOT_FOUND = 404

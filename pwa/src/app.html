@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="id" data-mode="%brand.mode%" data-dark-palette="%brand.dark_palette%">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+		<title>%brand.name%</title>
+		<link rel="icon" href="%brand.icon%" type="image/png" />
+		<link rel="manifest" href="/manifest.webmanifest" />
+		<link rel="apple-touch-icon" href="%brand.touch_icon%" />
+		<link rel="stylesheet" href="/brand.css" />
+		<meta name="theme-color" content="%brand.theme_color%" />
+		<meta name="color-scheme" content="%brand.mode%" />
+		<meta name="apple-mobile-web-app-capable" content="yes" />
+		<meta name="mobile-web-app-capable" content="yes" />
+		<meta name="apple-mobile-web-app-title" content="%brand.short_name%" />
+		<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+		<meta name="format-detection" content="telephone=no" />
+		%sveltekit.head%
+	</head>
+	<body data-sveltekit-preload-data="off">
+		<div class="contents">%sveltekit.body%</div>
+	</body>
+</html>

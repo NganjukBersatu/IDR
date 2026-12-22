@@ -1,0 +1,1 @@
+-- Versi 2: kolom staff_id di PendingOrder milik app lama menjadi user_id; dikerjakan di OfflineMigrations.kt karena hanya berlaku bila kolom lama masih ada.

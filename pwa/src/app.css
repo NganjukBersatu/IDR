@@ -1,0 +1,284 @@
+@import 'tailwindcss';
+
+/*
+ * Token tampilan, disalin dari tema app Android (ui/theme: AppColors, AppShapes, AppSpacing, AppSizes, AppTypography,
+ * AppEffects). Satuan dp di app sama dengan px di sini. Jangan menulis warna atau ukuran di luar token ini.
+ */
+@theme {
+	--color-*: initial;
+	--color-background: var(--brand-soft);
+	--color-surface: var(--brand-surface);
+	--color-surface-accent: var(--brand-tint);
+	--color-accent: var(--brand-accent);
+	/* Aksen sebagai tanda di atas permukaan (bintang, segmen): versi pekat yang tetap terlihat, karena aksen terang bisa hilang di atas putih. */
+	--color-accent-deep: var(--brand-accent-deep);
+	--color-outline: var(--brand-line);
+	/* Batas kotak isian: kontrol butuh minimal 3:1 terhadap latarnya, sedangkan garis pemisah sengaja samar. */
+	--color-field: color-mix(in srgb, var(--brand-muted) 75%, var(--brand-surface));
+	--color-primary: var(--brand-primary);
+	--color-on-primary: var(--brand-on-primary);
+	/* Warna utama sebagai teks, ikon, garis, dan batang grafik: turunan yang selalu terbaca di permukaan (lihat --brand-primary-ink). */
+	--color-primary-ink: var(--brand-primary-ink);
+	/* Tanda hias kecil (garis di bawah judul): warna utama yang diredupkan secukupnya supaya tetap terlihat di permukaan terang, sama dengan web. */
+	--color-mark: var(--brand-mark);
+	/* Butir navigasi yang sedang dibuka: pil gelap bertulisan warna utama yang dicerahkan, sama dengan web. */
+	--color-nav-active: var(--brand-nav-active);
+	--color-nav-active-text: var(--brand-nav-active-text);
+	--color-on-primary-muted: color-mix(in srgb, var(--brand-on-primary) 85.1%, transparent);
+	--color-on-primary-subtle: color-mix(in srgb, var(--brand-on-primary) 14.1%, transparent);
+	--color-content: var(--brand-ink);
+	--color-content-muted: var(--brand-muted);
+	--color-divider: var(--brand-line);
+	--color-scrim: rgb(0 0 0 / 0.902);
+	--color-selected: color-mix(in srgb, var(--brand-line) 40%, transparent);
+	/* Status: dasar tetap; teks = dasar 45% + ink, wadah = dasar 10% + surface, di OKLab seperti lerp di app. */
+	--color-danger: color-mix(in oklab, #b91c1c 45%, var(--brand-ink));
+	--color-danger-container: color-mix(in oklab, #b91c1c 10%, var(--color-surface));
+	--color-on-danger-container: var(--color-danger);
+	--status-warning-base: #a16207;
+	--color-warning: color-mix(in oklab, var(--status-warning-base) 45%, var(--brand-ink));
+	--color-warning-container: color-mix(in oklab, var(--status-warning-base) 10%, var(--color-surface));
+	--color-info: color-mix(in oklab, #1d4ed8 45%, var(--brand-ink));
+	--color-success: color-mix(in oklab, #0f766e 45%, var(--brand-ink));
+	--color-success-container: color-mix(in oklab, #0f766e 10%, var(--color-surface));
+	--color-violet: color-mix(in oklab, #6d28d9 45%, var(--brand-ink));
+	--color-rose: color-mix(in oklab, #be185d 45%, var(--brand-ink));
+	/* Isian padat status memakai dasarnya dengan teks putih tetap, bukan warna merek. */
+	--color-danger-solid: #b91c1c;
+	--color-on-status: #ffffff;
+	/* Teks di atas isian aksen: hampir hitam bila aksen terang, hampir putih bila gelap, sama dengan web. */
+	--color-on-accent: oklch(from var(--brand-accent) clamp(0.16, (0.57 - l) * 1000, 0.98) 0.01 h);
+	/* Redup di balik panel bawah dan dialog; nilai bawaan dialog Android. */
+	--color-dim: rgb(0 0 0 / 0.6);
+
+	--radius-field: 10px;
+	--radius-card: 24px;
+	--radius-sheet: 24px;
+
+	--font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+
+	--ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+	--ease-emphasized: cubic-bezier(0.2, 0, 0, 1);
+	--ease-bounce: cubic-bezier(0.34, 1.45, 0.5, 1);
+	--ease-exit: cubic-bezier(0.7, 0, 0.2, 1);
+	--ease-fast-out-linear-in: cubic-bezier(0.4, 0, 1, 1);
+	--ease-linear-out-slow-in: cubic-bezier(0, 0, 0.2, 1);
+}
+
+/* Warna ilustrasi keadaan kosong (unDraw): warna asli gambar dipetakan ke token, sehingga ilustrasi ikut palet toko dan mode gelap, sama dengan web. */
+:root {
+	--illustration-accent: var(--brand-primary);
+	--illustration-ink: var(--brand-ink);
+	--illustration-ink-soft: var(--brand-muted);
+	--illustration-line: var(--brand-line);
+	--illustration-tint: var(--brand-tint);
+	--illustration-paper: var(--brand-surface);
+}
+
+:root {
+	--effect-quick: 120ms;
+	--effect-standard: 240ms;
+	--effect-slow: 400ms;
+	--effect-loop: 1400ms;
+	--effect-stagger: 40ms;
+
+	--size-icon-small: 20px;
+	--size-icon: 24px;
+	--size-icon-large: 28px;
+	--size-icon-xlarge: 40px;
+	--size-border-thin: 1px;
+	--size-border-field: 1.5px;
+	--size-border-thick: 2px;
+	--size-control-small: 32px;
+	--size-control: 40px;
+	--size-avatar-large: 64px;
+	--size-content-max: 640px;
+	--size-rail: 224px;
+	--size-rail-collapsed: 72px;
+	--size-card-min: 140px;
+	--size-thumbnail: 88px;
+	--size-banner-baseline: 252px;
+	--size-tile-baseline: 112px;
+	--size-qr-max: 300px;
+
+	--space-touch: 48px;
+	--space-compact: 36px;
+
+	--page-padding: 12px;
+	--disabled-alpha: 0.5;
+
+	--safe-top: env(safe-area-inset-top, 0px);
+	--safe-bottom: env(safe-area-inset-bottom, 0px);
+	--safe-left: env(safe-area-inset-left, 0px);
+	--safe-right: env(safe-area-inset-right, 0px);
+}
+
+/* Layar lebar (Medium ke atas, lebih dari 640): jarak halaman 16 dan bilah bawah berganti rail kiri. */
+@media (min-width: 641px) {
+	:root {
+		--page-padding: 16px;
+	}
+}
+
+@layer base {
+	html,
+	body {
+		height: 100%;
+		margin: 0;
+		background: var(--color-background);
+		color: var(--color-content);
+		font-family: var(--font-sans);
+		font-size: 16px;
+		line-height: 22px;
+		-webkit-text-size-adjust: 100%;
+		-webkit-tap-highlight-color: transparent;
+		overscroll-behavior: none;
+	}
+
+	body {
+		overflow: hidden;
+	}
+
+	button,
+	input,
+	textarea,
+	select {
+		font: inherit;
+		color: inherit;
+	}
+
+	button {
+		cursor: pointer;
+		background: none;
+		border: 0;
+		padding: 0;
+		text-align: inherit;
+	}
+}
+
+@layer components {
+	/* Peran teks (AppTypography): satu-satunya gaya teks yang dipakai halaman. */
+	.text-display {
+		font-size: 35px;
+		line-height: 42px;
+		font-weight: 700;
+	}
+	.text-headline {
+		font-size: 26px;
+		line-height: 32px;
+		font-weight: 700;
+	}
+	.text-title {
+		font-size: 24px;
+		line-height: 30px;
+		font-weight: 700;
+	}
+	.text-body {
+		font-size: 16px;
+		line-height: 22px;
+		font-weight: 400;
+	}
+	/* Label dan keterangan minimal 14px supaya tetap terbaca oleh pemakai berumur dan berpenglihatan lemah, sama dengan batas di web. */
+	.text-label {
+		font-size: 14px;
+		line-height: 20px;
+		font-weight: 600;
+	}
+	.text-button {
+		font-size: 16px;
+		line-height: 22px;
+		font-weight: 700;
+	}
+	.text-caption {
+		font-size: 14px;
+		line-height: 20px;
+		font-weight: 400;
+	}
+}
+
+/*
+ * Bingkai besar (rail, kepala dasbor, kartu masuk): di dalamnya "primary" berarti warna bingkai toko, sehingga semua isi yang memakai
+ * pasangan primary/on-primary ikut benar tanpa token kedua. Di mode gelap backend menurunkan bingkai menjadi permukaan gelap.
+ */
+:root {
+	/* Warna utama yang terang (misalnya kuning) dipakai sebagai isian; sebagai teks atau garis kecerahannya dibatasi supaya terbaca di permukaan terang. */
+	--brand-primary-ink: oklch(from var(--brand-primary) min(l, 0.5) c h);
+	--brand-mark: oklch(from var(--brand-primary) min(l, 0.78) c h);
+	--brand-nav-active: var(--brand-ink);
+	--brand-nav-active-text: oklch(from var(--brand-primary) max(l, 0.85) c h);
+}
+
+:root[data-mode='dark'] {
+	--brand-primary-ink: oklch(from var(--brand-primary) max(l, 0.7) c h);
+	--brand-mark: var(--brand-primary-ink);
+	--brand-nav-active: var(--brand-ink);
+	--brand-nav-active-text: var(--brand-surface);
+}
+
+.chrome {
+	/* Teks di atas bingkai berwarna (misalnya kuning terang) tampak lebih tipis, jadi bobot dasarnya medium dan teks redupnya tetap pekat. */
+	font-weight: 500;
+	--color-primary: var(--brand-chrome);
+	/* Di dalam bingkai, teks berwarna utama hanya muncul di atas butir terpilih yang dibalik, jadi memakai warna bingkai apa adanya. */
+	--color-primary-ink: var(--brand-chrome);
+	--color-on-primary: var(--brand-on-chrome);
+	--color-on-primary-muted: color-mix(in srgb, var(--brand-on-chrome) 92%, transparent);
+	--color-on-primary-subtle: color-mix(in srgb, var(--brand-on-chrome) 14.1%, transparent);
+}
+
+.disabled-look {
+	opacity: var(--disabled-alpha);
+}
+
+/* Kilau kerangka (SkeletonBlock): 1,2 detik, linear, berulang. */
+@keyframes skeleton-shimmer {
+	from {
+		background-position: 200% 0;
+	}
+	to {
+		background-position: -100% 0;
+	}
+}
+.skeleton {
+	background: linear-gradient(90deg, var(--color-selected) 0%, var(--color-surface) 50%, var(--color-selected) 100%);
+	background-size: 200% 100%;
+	animation: skeleton-shimmer 1200ms linear infinite;
+}
+
+/* Titik berdenyut di tombol (LoadingDots): tiga titik bergantian. */
+@keyframes loading-dot {
+	from {
+		opacity: 0.35;
+	}
+	to {
+		opacity: 1;
+	}
+}
+
+/* Cincin penanda perhatian (pulseRing): memudar keluar dari tepi elemen, berulang. */
+@keyframes pulse-ring {
+	from {
+		transform: scale(0.78);
+		opacity: 0.85;
+	}
+	to {
+		transform: scale(1);
+		opacity: 0;
+	}
+}
+
+/* Kelas animasi yang dipakai LoadingDots dan MonthCalendar; jeda per titik diatur lewat animation-delay di komponennya. */
+.loading-dot {
+	animation: loading-dot calc(var(--effect-loop) / 2) var(--ease-standard) 0s infinite alternate;
+	opacity: 0.35;
+}
+
+.pulse-ring-loop {
+	animation: pulse-ring var(--effect-loop) var(--ease-linear-out-slow-in) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.skeleton {
+		animation: none;
+	}
+}

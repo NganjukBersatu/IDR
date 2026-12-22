@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sama dengan AppColors.background supaya peralihan layar pembuka ke aplikasi tanpa kedip. -->
+    <color name="launcher_background">#FFF9EA</color>
+    <!-- Latar ikon peluncur: warna bingkai merek, sama dengan rail dan kepala halaman; logo ikon dibuat terbaca di atasnya. -->
+    <color name="launcher_icon_background">#FEE403</color>
+    <!-- Sama dengan AppColors.chrome di mode terang, supaya layar pembuka sistem menyambung ke layar pembuka aplikasi. -->
+    <color name="splash_background">#FEE403</color>
+</resources>

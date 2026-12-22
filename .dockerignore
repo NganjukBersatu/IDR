@@ -1,0 +1,11 @@
+# Tautan lokal dan hasil build tidak ikut konteks Docker; image membangunnya sendiri.
+**/node_modules
+**/.svelte-kit
+**/build
+**/dist
+**/__pycache__
+management/web/pos-web
+app
+landing
+.env
+.env.*

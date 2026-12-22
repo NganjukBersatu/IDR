@@ -1,0 +1,44 @@
+# Jawaban merek IDR hasil render Copier dari Template-Cashier v0.4.1-272-gc60c905; satu sumber merek untuk web, PWA, aplikasi, dan Management.
+app_version: 1.0.0
+application_id: id.idr.app
+brand_name: IDR
+brand_short_name: IDR
+brand_slug: idr
+brand_storefront_caption: IDR Integrated Digital Retail
+color_accent: EAE3C5
+color_accent_deep: 635F48
+color_accent_line: CEC7AB
+color_accent_soft: F9F1D3
+color_chrome: FEE403
+color_dark_accent: 4B4732
+color_dark_accent_deep: CEC7AB
+color_dark_accent_line: 635F48
+color_dark_accent_soft: 34311D
+color_dark_ink: E9E2CF
+color_dark_ink_line: 7D775F
+color_dark_ink_soft: 2D2A1D
+color_dark_line: 4B4732
+color_dark_muted: CEC7AB
+color_dark_on_primary: 1E1C10
+color_dark_page: '151308'
+color_dark_primary: FEE403
+color_dark_primary_deep: EED500
+color_dark_soft: '151308'
+color_dark_surface: '222014'
+color_dark_tint: 2D2A1D
+color_ink: 1E1C10
+color_ink_line: CEC7AB
+color_ink_soft: F4EEDA
+color_line: CEC7AB
+color_muted: 4B4732
+color_on_chrome: 1E1C10
+color_on_primary: 1E1C10
+color_page: FAF3E0
+color_primary: FEE403
+color_primary_deep: EED500
+color_soft: FFF9EA
+color_surface: FFFFFF
+color_tint: EEE8D4
+developer_credit: Nganjuk Young Preneur
+github_repository: NganjukBersatu/IDR
+railway_bucket_region: sin
