@@ -8,6 +8,8 @@ const BACKEND_URL = "http://${{backend.RAILWAY_PRIVATE_DOMAIN}}:${{backend.PORT}
 // Railway mengakhiri TLS di tepi, jadi skema dan host asli dibaca dari header yang diteruskannya.
 // Proses yang jatuh dinyalakan lagi, paling banyak tiga kali, supaya kerusakan tetap tidak berputar tanpa akhir.
 const RESTART = { restartPolicyType: "ON_FAILURE", restartPolicyMaxRetries: 3 } as const;
+// Push hanya men-deploy layanan yang berkasnya berubah; pola dihitung dari akar repo.
+const watch = (folder: "backend" | "web" | "pwa" | "landing") => ({ watchPatterns: [`/${folder}/**`] });
 const NODE_SERVER = { NODE_ENV: "production", HOST: "0.0.0.0", PROTOCOL_HEADER: "x-forwarded-proto", HOST_HEADER: "x-forwarded-host" };
 // Satu sumber untuk web dan PWA: nilainya diisi sekali di backend, keduanya merujuk ke sana.
 const STORE_FROM_BACKEND = {
@@ -15,7 +17,11 @@ const STORE_FROM_BACKEND = {
   BRAND_ASSET_BASE_URL: "${{backend.BRAND_ASSET_BASE_URL}}",
 };
 // Web Management memakai web/ sebagai pustakanya, jadi kedua layanan Management dibangun dari akar repo lewat docker/*.Dockerfile.
-const dockerfile = (app: "management-api" | "management-web") => ({ builder: "DOCKERFILE", dockerfilePath: `docker/${app}.Dockerfile` }) as const;
+const dockerfile = (app: "management-api" | "management-web", sources: string[]) => ({
+  builder: "DOCKERFILE" as const,
+  dockerfilePath: `docker/${app}.Dockerfile`,
+  watchPatterns: [...sources, `/docker/${app}.Dockerfile`, "/.dockerignore"],
+});
 const MANAGEMENT_API_PORT = "8000";
 const MANAGEMENT_API_URL = "http://${{management-api.RAILWAY_PRIVATE_DOMAIN}}:${{management-api.PORT}}";
 // Database Management menumpang di server Postgres kasir; pra-deploy Management membuatnya bila belum ada.
@@ -35,6 +41,7 @@ export default defineRailway(() => {
 
   const backend = service("backend", {
     source: github(REPOSITORY, { rootDirectory: "backend" }),
+    build: watch("backend"),
     // Satu soket IPv4 dan IPv6: jaringan privat Railway (web, PWA) memakai IPv6, cek kesehatan dan domain publik memakai IPv4.
     start: "python serve.py",
     // Migrasi dan penjaga data berjalan sebelum versi baru menerima permintaan; gagal berarti deploy dihentikan.
@@ -65,6 +72,8 @@ export default defineRailway(() => {
       MIN_VERSION_APK: "1.0.0",
       MIN_VERSION_PWA: "1.0.0",
       DOWNLOAD_URL: "https://${{web.RAILWAY_PUBLIC_DOMAIN}}/unduh",
+      // Tombol demo di layar masuk mengganti data seluruh sistem, jadi dimatikan di produksi.
+      DEMO_ENABLED: "false",
       // Kunci bersama dengan layanan Management (POS_SERVICE_KEY di sana); minimal 32 karakter, diisi sekali di Railway.
       MANAGEMENT_SERVICE_KEY: preserve(),
       MANAGEMENT_WEB_URL: "https://${{management-web.RAILWAY_PUBLIC_DOMAIN}}",
@@ -73,7 +82,7 @@ export default defineRailway(() => {
 
   const web = service("web", {
     source: github(REPOSITORY, { rootDirectory: "web" }),
-    build: "npm run build",
+    build: { buildCommand: "npm run build", ...watch("web") },
     start: "node build",
     deploy: RESTART,
     // Foto dari APK dikirim lewat server ini (/api), jadi batas isi permintaan dinaikkan.
@@ -82,7 +91,7 @@ export default defineRailway(() => {
 
   const pwa = service("pwa", {
     source: github(REPOSITORY, { rootDirectory: "pwa" }),
-    build: "npm run build",
+    build: { buildCommand: "npm run build", ...watch("pwa") },
     start: "node build",
     healthcheck: "/health",
     healthcheckTimeout: 120,
@@ -93,7 +102,7 @@ export default defineRailway(() => {
 
   const managementApi = service("management-api", {
     source: github(REPOSITORY),
-    build: dockerfile("management-api"),
+    build: dockerfile("management-api", ["/management/backend/**"]),
     preDeploy: "python scripts/predeploy.py",
     healthcheck: "/health",
     healthcheckTimeout: 120,
@@ -114,7 +123,7 @@ export default defineRailway(() => {
 
   const managementWeb = service("management-web", {
     source: github(REPOSITORY),
-    build: dockerfile("management-web"),
+    build: dockerfile("management-web", ["/management/web/**", "/web/**", "!/web/apk/**", "/.copier-answers.yml"]),
     healthcheck: "/health",
     healthcheckTimeout: 120,
     deploy: RESTART,
@@ -124,6 +133,7 @@ export default defineRailway(() => {
   // Situs statis Vite disajikan Caddy bawaan Railpack; mode SPA mengarahkan alamat yang tidak dikenal ke index.html untuk vue-router.
   const landing = service("landing", {
     source: github(REPOSITORY, { rootDirectory: "landing" }),
+    build: watch("landing"),
     deploy: RESTART,
     env: { RAILPACK_SPA_OUTPUT_DIR: "dist" },
   });
